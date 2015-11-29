@@ -1,6 +1,6 @@
 ## 2015-11-28
 
-Today I've been working through a **Node.js** + **MySQL** example, and a file storage example. I also learned a bit about the process object in Node. Apart from Node, I went through a PluralSight course on **Sublime Text**. I'm growing increasingly fond of Sublime and will probably use it for everything in this project. An interesting alternative is the web based IDE **Cloud9**. To do next:
+Today I've been working through a **Node.js** + **MySQL** example, and a file storage example. I also learned a bit about the `process` object in Node. Apart from Node, I went through a PluralSight course on **Sublime Text**. I'm growing increasingly fond of Sublime and will probably use it for everything in this project. An interesting alternative is the web based IDE **Cloud9**. To do next:
 
 * Read the MDN pages on `JSON.parse()` and `JSON.stringify()`.
 * Read the Joyent pages on design (later).
