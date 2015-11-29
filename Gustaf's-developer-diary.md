@@ -1,3 +1,7 @@
+## 2015-11-29
+
+Now I understand `JSON.parse()` and `JSON.stringify()`. Much of the rest of the day, I have struggled to understand control flow in **Node.js** programs. I made some progress, but it's still fuzzy and mysterious. I have continued to work on file storage and MySQL examples.
+
 ## 2015-11-28
 
 Today I've been working through a **Node.js** + **MySQL** example, and a file storage example. I also learned a bit about the `process` object in Node. Apart from Node, I went through a PluralSight course on **Sublime Text**. I'm growing increasingly fond of Sublime and will probably use it for everything in this project. An interesting alternative is the web based IDE **Cloud9**. To do next:
