@@ -4,6 +4,7 @@ Today I've been working through a **Node.js** + **MySQL** example, and a file st
 
 * Read the MDN pages on `JSON.parse()` and `JSON.stringify()`.
 * Read the Joyent pages on design (later).
+* Study the _File System_ and _Path_ modules of the Node.js API.
 * Keep studying and improving the file storage example.
 * Keep studying and improving the MySQL example.
 * Get through the _Introduction to Node.js_ course on PluralSight.
