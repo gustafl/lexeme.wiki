@@ -3,7 +3,9 @@
 Now I understand `JSON.parse()` and `JSON.stringify()`. I still struggle to understand callbacks and events in **Node.js**. I have continued to work on the file storage and MySQL examples. I also got a little acquainted with the _Net_ module and how to use the Windows **telnet** client to interact with TCP servers. At times, I feel my **JavaScript** is lacking, and I should probably read through the _JavaScript Guide_ at MDN soon. I begin to feel at home in **Sublime Text**, and learned how to build code within the editor, so I don't have to switch back and forth to the command-line. Things to do:
 
 * Keep learning about callbacks and events in Node.js.
-* Start reading the _JavaScript Guide_ at MDN.
+* Read the _JavaScript Guide_ at MDN.
+* Read the MySQL module documentation.
+* Finish the MySQL example.
 
 ## 2015-11-28
 
