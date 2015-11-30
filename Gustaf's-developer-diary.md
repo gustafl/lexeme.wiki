@@ -1,15 +1,18 @@
 ## 2015-11-29
 
-Now I understand `JSON.parse()` and `JSON.stringify()`. Much of the rest of the day, I have struggled to understand control flow in **Node.js** programs. I made some progress, but it's still fuzzy and mysterious. I have continued to work on file storage and MySQL examples.
+Now I understand `JSON.parse()` and `JSON.stringify()`. I still struggle to understand callbacks and events in **Node.js**. I have continued to work on the file storage and MySQL examples. I also got a little acquainted with the _Net_ module and how to use the Windows **telnet** client to interact with TCP servers. At times, I feel my JavaScript is lacking, and I should probably read through the _JavaScript Guide_ at MDN soon. I begin to feel at home in **Sublime Text**, and learned how to build code within the editor, so I don't have to switch back and forth to the command-line. Things to do:
+
+* Keep learning about callbacks and events in Node.js.
+* Start reading the _JavaScript Guide_ at MDN.
 
 ## 2015-11-28
 
-Today I've been working through a **Node.js** + **MySQL** example, and a file storage example. I also learned a bit about the `process` object in Node. Apart from Node, I went through a PluralSight course on **Sublime Text**. I'm growing increasingly fond of Sublime and will probably use it for everything in this project. An interesting alternative is the web based IDE **Cloud9**. To do next:
+Today I've been working through a **Node.js** + **MySQL** example, and a file storage example. I also learned a bit about the `process` object in Node. Apart from Node, I went through a PluralSight course on **Sublime Text**. I'm growing increasingly fond of Sublime and will probably use it for everything in this project. An interesting alternative is the web based IDE **Cloud9**. Things to do:
 
-* Read the MDN pages on `JSON.parse()` and `JSON.stringify()`.
+* ~~Learn about `JSON.parse()` and `JSON.stringify()`.~~
 * Read the Joyent pages on design (later).
 * Study the _File System_ and _Path_ modules of the Node.js API.
-* Keep studying and improving the file storage example.
+* ~~Keep studying and improving the file storage example.~~
 * Keep studying and improving the MySQL example.
 * Get through the _Introduction to Node.js_ course on PluralSight.
 
