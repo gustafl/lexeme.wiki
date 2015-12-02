@@ -1,11 +1,15 @@
+## 2015-12-01
+
+For the past two nights I have continued to study flow control in **Node.js**. I learned using **Nimble**, and looked at other flow control tools, and how to implement it yourself.
+
 ## 2015-11-29
 
 Now I understand `JSON.parse()` and `JSON.stringify()`. I still struggle to understand how to structure the code with callbacks and events in **Node.js**. I have continued to work on the file storage and MySQL examples. I also got a little acquainted with the _Net_ module and how to use the Windows **telnet** client to interact with TCP servers. At times, I feel my **JavaScript** is lacking, and I should probably read through the _JavaScript Guide_ at MDN soon. I begin to feel at home in **Sublime Text**, and learned how to build code within the editor, so I don't have to switch back and forth to the command-line. Things to do:
 
-* Keep learning about callbacks and events in Node.js.
+* ~~Keep learning about callbacks and events in Node.js.~~
 * Read the _JavaScript Guide_ at MDN.
 * Read the MySQL module documentation.
-* Finish the MySQL example.
+* Rewrite the MySQL example with control flow.
 
 ## 2015-11-28
 
@@ -15,7 +19,7 @@ Today I've been working through a **Node.js** + **MySQL** example, and a file st
 * Read the Joyent pages on design (later).
 * Study the _File System_ and _Path_ modules of the Node.js API.
 * ~~Keep studying and improving the file storage example.~~
-* Keep studying and improving the MySQL example.
+* ~~Keep studying and improving the MySQL example.~~
 * Get through the _Introduction to Node.js_ course on PluralSight.
 
 ## 2015-11-26
