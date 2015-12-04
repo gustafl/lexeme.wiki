@@ -1,6 +1,6 @@
 ## 2015-12-04
 
-I continued learning Connect today. The pile of things to learn grows:
+I continued learning **Connect** today. And the pile of things to learn grew:
 
 * Learn about [React](https://facebook.github.io/react/).
 * Learn about [Backbone.js](http://backbonejs.org/)
