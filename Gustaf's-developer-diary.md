@@ -2,9 +2,9 @@
 
 I continued learning Connect today.
 
-* Learn about **React**.
-* Learn about **Backbone**.
-* Learn about the **request** library.
+* Learn about [React](https://facebook.github.io/react/).
+* Learn about [Backbone.js](http://backbonejs.org/)
+* Learn about the [request](https://github.com/request/request) library.
 
 ## 2015-12-03
 
