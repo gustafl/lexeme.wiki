@@ -1,11 +1,12 @@
 ## 2015-12-04
 
-I continued learning **Connect** today. And the pile of things to learn grew:
+I continued learning **Connect** today. I've identified some JavaScript/Node libraries I should probably learn about:
 
-* Learn about [React](https://facebook.github.io/react/).
-* Learn about [Backbone.js](http://backbonejs.org/)
-* Learn about the [request](https://github.com/request/request) library.
-* Learn about [Mocha](https://mochajs.org/).
+* [React](https://facebook.github.io/react/)
+* [Backbone.js](http://backbonejs.org/)
+* [request](https://github.com/request/request)
+* [Mocha](https://mochajs.org/)
+* [Underscore.js](http://underscorejs.org/)
 
 ## 2015-12-03
 
