@@ -5,6 +5,7 @@ I continued learning **Connect** today. And the pile of things to learn grew:
 * Learn about [React](https://facebook.github.io/react/).
 * Learn about [Backbone.js](http://backbonejs.org/)
 * Learn about the [request](https://github.com/request/request) library.
+* Learn about [Mocha](https://mochajs.org/).
 
 ## 2015-12-03
 
