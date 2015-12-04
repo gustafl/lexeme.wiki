@@ -4,6 +4,7 @@ I continued learning Connect today.
 
 * Learn about **React**.
 * Learn about **Backbone**.
+* Learn about the **request** library.
 
 ## 2015-12-03
 
