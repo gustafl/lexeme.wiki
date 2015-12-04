@@ -1,3 +1,16 @@
+## 2015-12-04
+
+I continued learning Connect today.
+
+* Learn about **React**.
+* Learn about **Backbone**.
+
+## 2015-12-03
+
+I started learning Connect today.
+
+* Consider re-installing Node.js using **nvm**.
+
 ## 2015-12-01
 
 For the past two nights I have continued to study flow control in **Node.js**. I learned using **Nimble**, and looked at other flow control tools, and how to implement it yourself.
