@@ -1,6 +1,6 @@
 ## 2015-12-04
 
-I continued learning **Connect** today. I've identified some JavaScript/Node libraries I should probably learn about:
+I continued learning **Connect** today. I also studied the _Timers_ module in the Node API. Here are some JavaScript/Node libraries I should probably learn about:
 
 * [React](https://facebook.github.io/react/)
 * [Backbone.js](http://backbonejs.org/)
