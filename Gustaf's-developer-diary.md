@@ -1,3 +1,7 @@
+## 2016-01-15
+
+I have started learning **Express**. Today I finished a course on Express on PluralSight and read the [Semantic Versioning](http://semver.org/) specification. I also read about [package.json](https://docs.npmjs.com/files/package.json) files in NPM.
+
 ## 2015-12-04
 
 I continued learning **Connect** today. I also studied the _Timers_ module in the Node API. Here are some JavaScript/Node libraries I should probably learn about:
