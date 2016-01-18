@@ -1,6 +1,11 @@
 ## 2016-01-18
 
-Since last time I've started learning **MongoDB**. I already feel quite at home with it. I started the official web course, and I think I might be ready for certification in March. The course includes **Express** too, so I've continued learning about that too, in particular templating engines. I managed to get **Mustache** working, but don't understand how I'm supposed to do anything useful without conditionals and loops. I need to get some other templating engine working too.
+Since last time I've started learning **MongoDB**. I already feel quite at home with it. I started the official web course, and I think I might be ready for certification in March. The course includes **Express** too, so I've continued learning about that too, in particular templating engines. I managed to get **Mustache** working, but don't understand how I'm supposed to do anything useful without conditionals and loops. I need to get some other templating engine working too. Things to do:
+
+* Try more templating engines: Jade, EJS, Hogan, Handlebars and Nunshuck.
+* Finish reading the Express Guides.
+* Finish reading the Getting Started With MongoDB.
+
 
 ## 2016-01-15
 
