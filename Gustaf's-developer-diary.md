@@ -1,3 +1,7 @@
+## 2016-01-18
+
+Since last time I've started learning **MongoDB**. I already feel quite at home with it. I started the official web course, and I think I might be ready for certification in March. The course includes **Express** too, so I've continued learning about that too, in particular templating engines. I managed to get **Mustache** working, but don't understand how I'm supposed to do anything useful without conditionals and loops. I need to get some other templating engine working too.
+
 ## 2016-01-15
 
 I have started learning **Express**. Today I finished a course on Express on PluralSight and read the [Semantic Versioning](http://semver.org/) specification. I also read about [package.json](https://docs.npmjs.com/files/package.json) files in NPM.
