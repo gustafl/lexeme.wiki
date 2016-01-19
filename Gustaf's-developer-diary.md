@@ -1,6 +1,17 @@
 ## 2016-01-19
 
-Today I finished a Course on **MongoDB** on PluralSight. Spent the rest of the day on **Express**. I mostly learned about routing. Also got acquainted with **Bower** and **Gulp**, and learned how to start from a **Bootstrap** temple with Express.
+Today I finished a Course on **MongoDB** on PluralSight. Spent the rest of the day on **Express**. I mostly learned about routing. Also got acquainted with **Bower** and **Gulp**, and learned how to start from a **Bootstrap** temple with Express. More things to learn:
+
+* oAuth
+* Passport
+* JSHint
+* JSCS
+* Wiredep
+* Jade
+* EJS
+* Handlebars
+* Gulp-inject
+* MSSQL (NPM)
 
 ## 2016-01-18
 
