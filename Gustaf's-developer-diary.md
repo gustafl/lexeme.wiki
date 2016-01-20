@@ -1,3 +1,7 @@
+## 2016-01-20
+
+I kept learning about templating engines for Node. **EJS** appears to be largely abandoned. I like **Hogan** and I'm warming up to **Jade**. I also need to try out **Handlebars**.
+
 ## 2016-01-19
 
 Today I finished a Course on **MongoDB** on PluralSight. Spent the rest of the day on **Express**. I mostly learned about routing. Also got acquainted with **Bower** and **Gulp**, and learned how to start from a **Bootstrap** temple with Express. More things to learn:
