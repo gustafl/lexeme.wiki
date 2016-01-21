@@ -1,6 +1,6 @@
 ## 2016-01-20
 
-I kept learning about templating engines for Node. **EJS** appears to be largely abandoned. I like **Hogan** and I'm warming up to **Jade**. I also need to try out **Handlebars**.
+I kept learning about templating engines for Node. **EJS** appears to be largely abandoned. I like **Hogan** and I'm warming up to **Jade**. I also need to try out **Handlebars**, **Plates** and **Stylus**.
 
 ## 2016-01-19
 
