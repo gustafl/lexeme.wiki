@@ -1,3 +1,7 @@
+## 2016-01-21
+
+Today I finished the PluralSight course on **Handlebars**. I hate it when courses begin with a half-finished demo application, that only distracts you from what you're actually there to learn. I also began learning **Gulp**. After this, the plan is to refresh what I learned in the PluralSight **Express** course.
+
 ## 2016-01-20
 
 I kept learning about templating engines for Node. **EJS** appears to be largely abandoned. I like **Hogan** and I'm warming up to **Jade**. I also need to try out **Handlebars**, **Plates** and **Stylus**.
