@@ -4,7 +4,7 @@ Today I took a deep dive into **JSHint** by making my own `.jshintrc` file and l
 
 ## 2016-01-21
 
-Today I finished the PluralSight course on **Handlebars**. Handlebars looks nice, but I hate it when courses begin with a half-finished demo application, that only distracts you from what you're actually there to learn. I also began learning **Gulp**, **JSHint** and **JSCS**. After this, the plan is to refresh what I learned in the PluralSight **Express** course.
+Today I finished the PluralSight course on **Handlebars**. Handlebars looks nice, but I hate it when courses begin with a half-finished demo application, that only distracts you from what you're there to learn. I also began learning **Gulp**, **JSHint** and **JSCS**. After this, the plan is to refresh what I learned in the PluralSight **Express** course.
 
 ## 2016-01-20
 
