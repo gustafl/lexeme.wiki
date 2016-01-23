@@ -1,6 +1,6 @@
 ## 2016-01-22
 
-Today I took a deep dive into **JSHint** by making my own `.jshintrc` file and learning how to use it with **Sublime Text**. Some other day, I'll do the same with JSCS.
+Today I took a deep dive into **JSHint** by making my own `.jshintrc` file and learning how to use it with **Sublime Text**. Tomorrow I'll do the same with JSCS. I decided to go with **Handlebars** as my templating engine, so I hope the **express-handlebars** package will conform to the standard. I got to see how to use Handlebars on the client-side, but I don't like it. It feels weird to put markup in script tags. I experimented more with **Gulp**.
 
 ## 2016-01-21
 
