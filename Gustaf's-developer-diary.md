@@ -1,3 +1,7 @@
+## 2016-01-24
+
+Today I ran into a problem that made me question Windows as a viable Node platform. I was about to install the **node-inspector** package for debugging Node apps in Chrome, but [got stuck](https://github.com/nodejs/node-gyp/issues/629) on a dependency relating to **gyp**, an old Python 2.7 build-tool which is apparently used for packages with C/C++ dependencies. Lesson learned: if an NPM package has `node-gyp` or `node-pre-gyp` among its dependencies, avoid it. The problem is some critically important packages, like node-inspector, depend on them. The 'fix' is apparently to download 6 GB of stuff from Microsoft and install an 8 year old version of Python... Nah. Things seem to be much easlier on Mac/Linux. Apart from this, I continued learning **Gulp**.
+
 ## 2016-01-23
 
 Today I made my own `.jscsrc` file. It took a long while, but I'm happy with the result and look forward to use my JSHint and JSCS files in my future projects. I also continued learning **Gulp**.
