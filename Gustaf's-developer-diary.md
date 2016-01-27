@@ -1,3 +1,7 @@
+## 2016-01-26
+
+I learned how to connect to **SQL Server** using the MSSQL package. It took a while to figure out how to configure SQL Server to accept the requests. I'm happy I can now store things in my favorite database. I will continue learning **MongoDB**, but it has had low priority for a few days while I have focused on learning **Express**. I'm now aquainted with **Hapi** too. I really like it, possibly even more than Express. I've also improved my skills with **Handlebars**.
+
 ## 2016-01-24
 
 Today I ran into a problem that made me question Windows as a viable Node platform. I was about to install the **node-inspector** package for debugging Node apps in Chrome, but [got stuck](https://github.com/nodejs/node-gyp/issues/629) on a dependency relating to **gyp**, an old Python 2.7 build-tool which is apparently used for packages with C/C++ dependencies. Lesson learned: if an NPM package has `node-gyp` or `node-pre-gyp` among its dependencies, avoid it. The problem is some critically important packages, like node-inspector, depend on them. The 'fix' is apparently to download 6 GB of stuff from Microsoft and install an 8 year old version of Python... Nah. Things seem to be much easlier on Mac/Linux. Apart from this, I continued learning **Gulp**.
