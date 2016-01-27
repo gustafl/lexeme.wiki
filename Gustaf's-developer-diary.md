@@ -30,12 +30,12 @@ Today I finished a Course on **MongoDB** on PluralSight. Spent the rest of the d
 * Passport
 * ~~JSHint~~
 * ~~JSCS~~
-* Wiredep
+* ~~Wiredep~~
 * ~~Jade~~
 * ~~EJS~~
 * ~~Handlebars~~
-* Gulp-inject
-* MSSQL (NPM)
+* ~~Gulp-inject~~
+* ~~MSSQL (NPM)~~
 
 ## 2016-01-18
 
