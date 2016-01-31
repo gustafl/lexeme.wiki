@@ -5,6 +5,14 @@ I've made good progress on several fronts. I overcame the evil **gyp** issue. At
 * Get Node.js debugging in Chrome using node-inspector to work.
 * Read the "this and object prototypes" book.
 
+Things to learn:
+
+* Chai
+* Karma
+* Mocha
+* Sinon
+* PhantomJS
+
 ## 2016-01-26
 
 I learned how to connect to **SQL Server** using the MSSQL package. It took a while to figure out how to configure SQL Server to accept the requests. I'm happy I can now store things in my favorite database. I will continue learning **MongoDB**, but it has had low priority for a few days while I have focused on learning **Express**. I'm now aquainted with **Hapi** too. I really like it, possibly even more than Express. I've also improved my skills with **Handlebars**.
