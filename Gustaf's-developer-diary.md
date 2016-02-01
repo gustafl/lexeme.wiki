@@ -1,3 +1,16 @@
+## 2016-01-31
+
+This library will surely come in handy:
+
+https://github.com/mbostock/d3/wiki/Gallery
+
+Things to learn:
+
+* Lodash
+* async
+* forever
+* Redis
+
 ## 2016-01-30
 
 I've made good progress on several fronts. I overcame the evil **gyp** issue. At least I managed to install the excellent **browser-sync** module, which has dependency to gyp, so hopefully other gyp-dependent modules will work too. Browser-sync removed the need to refresh the browser after each code change -- it watches one or more files for changes, and refreshes the browser window automatically as needed. I also made great progress in my understanding of JavaScripts special flavor of OOP. I spend much of the day with the Gulp course again, but was annoyed at all the AngularJS content. Angular is not high on the list of things to learn at the moment. Things to do:
