@@ -1,0 +1,1 @@
+![Lexeme data model](http://gustaf.us/dev/lexeme/lexeme_data_model.png)
