@@ -212,7 +212,7 @@ CREATE TABLE `lexeme` (
 
 ### 2.6.3 Description
 
-The lexeme table is the most central, due to its number of relations. Words are stored like in a dictionary, in their root form. Each word is stored with its language, lexical category, spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)). Alternative spellings of the root are considered inflections and stored in the inflections table (this is one of very few cases where the model departs from "reality" in the name of simplicity).
+The lexeme table is the most central, due to its number of relations. Words are stored like in a dictionary, in their root form. Each word is stored with its language, lexical category, spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)). Alternative spellings of the root are considered inflections and stored in the `inflection` table.
 
 ## 2.7 lexeme_grammatical_category
 
