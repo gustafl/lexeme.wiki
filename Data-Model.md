@@ -15,6 +15,18 @@ Word data is stored in an SQL database with 8 tables:
 
 The RDBMS is **MySQL**. The collation is **utf8mb4**.
 
+## 1.1 RDBMS
+
+The RDBMS is **MySQL**.
+
+## 1.2 Collation
+
+The collation is **utf8mb4**. Note that the `utf8` collation does [not](https://mathiasbynens.be/notes/mysql-utf8mb4)  support the full range of Unicode in MySQL.
+
+```SQL
+ALTER DATABASE `lexeme` CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
+```
+
 ## 1.1 Overview
 
 Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they based on.
@@ -58,7 +70,7 @@ Grammatical categories come in at least three variations:
 
 In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `name` field is  used while the `grammeme` table is not. 
 
-Of course, different languages have different sets of grammatical categories and grammemes. These two tables are language-agnostic, and only stores the linguistic terms regardless of language.
+Of course, different languages have different sets of grammatical categories and grammemes. These two tables are language-agnostic.
 
 ## 2.2 grammeme
 
@@ -83,7 +95,7 @@ CREATE TABLE `grammeme` (
 )
 ```
 
-### 2.2.2 Description
+### 2.2.3 Description
 
 Grammemes are the values of grammatical categories. Most often, there will be an enumeration of values for each grammatical category. Grammemes belonging to the same grammatical category are grouped using the `grammatical_category` field, which is a reference to `grammatical_category.id`. Some grammatical categories have no grammemes.
 
@@ -98,7 +110,21 @@ Grammemes are the values of grammatical categories. Most often, there will be an
 | spelling       | varchar(100) |    |    |    |
 | pronounciation | varchar(100) |    |    |    |
 
-### 2.3.2 Description
+### 2.3.2 SQL
+
+```SQL
+CREATE TABLE `inflection` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `lexeme` int(10) unsigned NOT NULL,
+  `spelling` varchar(100) NOT NULL,
+  `pronounciation` varchar(100) NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `lexeme_fk_idx` (`lexeme`),
+  CONSTRAINT `inflection_lexeme_fk` FOREIGN KEY (`lexeme`) REFERENCES `lexeme` (`id`)
+)
+```
+
+### 2.3.3 Description
 
 Inflections are the variants of a word. The noun _houses_ is an inflection of the root word house. The verb _ran_ is an inflection of the root word _run_. In a sense, the root maybe seen as just another inflection, but in this model it is stored separately in the _lexeme_ table. Each inflection refer back to its root using the `lexeme` field, which maps to lexeme.id`. Each inflection is stored with its spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)).
 
@@ -111,7 +137,21 @@ Inflections are the variants of a word. The noun _houses_ is an inflection of th
 | inflection           | int(10)      | X  |    | X  |
 | grammatical_category | tinyint(3)   | X  |    | X  |
 
-### 2.4.2 Description
+### 2.4.2 SQL
+
+```SQL
+CREATE TABLE `inflection_grammatical_category` (
+  `inflection` int(10) unsigned NOT NULL,
+  `grammatical_category` tinyint(3) unsigned NOT NULL,
+  PRIMARY KEY (`inflection`,`grammatical_category`),
+  KEY `inflection_fk_idx` (`inflection`),
+  KEY `grammatical_category_fk_idx` (`grammatical_category`),
+  CONSTRAINT `inflection_grammatical_category_grammatical_category_fk` FOREIGN KEY (`grammatical_category`) REFERENCES `grammatical_category` (`id`),
+  CONSTRAINT `inflection_grammatical_category_inflection_fk` FOREIGN KEY (`inflection`) REFERENCES `inflection` (`id`)
+)
+```
+
+### 2.4.3 Description
 
 This is a mapping table describing the many-to-many relationship between inflections and grammatical categories. One inflection may have many grammatical categories and many grammatical categories may be shared by many inflections.
 
@@ -125,6 +165,17 @@ This is a mapping table describing the many-to-many relationship between inflect
 | name | varchar(50) | X  |    | X  |
 | code | varchar(5)  | X  |    | X  |
 
+### 2.5.2 SQL
+
+```SQL
+CREATE TABLE `language` (
+  `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(50) NOT NULL,
+  `code` varchar(5) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `code` (`code`)
+)
+```
 ### 2.5.2 Description
 
 This table hosts the languages used for lexemes (and by extension inflections). Languages are stored in two forms: as title-cased names (e.g. "English"), and as two-letter ISO 639-1 codes (e.g. "en").
@@ -141,6 +192,48 @@ This table hosts the languages used for lexemes (and by extension inflections). 
 | spelling         | varchar(100)  | X  |    |    |
 | pronounciation   | varchar(100)  | X  |    |    |
 
-### 2.6.2 Description
+### 2.6.2 SQL
 
-The lexeme table is the most central in the model, by . Here, root words (the dictionary form)
+CREATE TABLE `lexeme` (
+  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
+  `language` tinyint(3) unsigned NOT NULL,
+  `lexical_category` tinyint(3) unsigned NOT NULL,
+  `spelling` varchar(100) NOT NULL,
+  `pronounciation` varchar(100) NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `language_fk_idx` (`language`),
+  KEY `lexical_category_fk_idx` (`lexical_category`),
+  CONSTRAINT `lexeme_language_fk` FOREIGN KEY (`language`) REFERENCES `language` (`id`),
+  CONSTRAINT `lexeme_lexical_category_fk` FOREIGN KEY (`lexical_category`) REFERENCES `lexical_category` (`id`)
+)
+
+### 2.6.3 Description
+
+The lexeme table is the most central, due to its number of relations. Words are stored like in a dictionary, in their root form. Each word is stored with its language, lexical category, spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)). Alternative spellings of the root are considered inflections and stored in the inflections table (this is one of very few cases where the model departs from "reality" in the name of simplicity).
+
+## 2.7 lexeme_grammatical_category
+
+### 2.7.1 Fields
+
+| Name                 | Type         | UN | AI | PK |
+|----------------------|--------------|:--:|:--:|:--:|
+| lexeme               | int(10)      | X  |    | X  |
+| grammatical_category | tinyint(3)   | X  |    | X  |
+
+### 2.7.2 SQL
+
+```SQL
+CREATE TABLE `lexeme_grammatical_category` (
+  `lexeme` int(10) unsigned NOT NULL,
+  `grammatical_category` tinyint(3) unsigned NOT NULL,
+  PRIMARY KEY (`lexeme`,`grammatical_category`),
+  KEY `lexeme_fk_idx` (`lexeme`),
+  KEY `grammatical_category_fk_idx` (`grammatical_category`),
+  CONSTRAINT `lexeme_grammatical_category_grammatical_category_fk` FOREIGN KEY (`grammatical_category`) REFERENCES `grammatical_category` (`id`),
+  CONSTRAINT `lexeme_grammatical_category_lexeme_fk` FOREIGN KEY (`lexeme`) REFERENCES `lexeme` (`id`)
+)
+```
+
+### 2.7.3 Description
+
+This is a mapping table describing the many-to-many relationship between lexemes and grammatical categories. Contrary to some lingustic models, this model argues that lexemes themselves (not only their inflections) have grammatical categories. For instance, the grammatical category _gender_ is not a property of the inflection, but of the root word. One lexeme may have many grammatical categories and many grammatical categories may be shared by many lexemes.
