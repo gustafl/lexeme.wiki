@@ -13,15 +13,13 @@ Word data is stored in an SQL database with 8 tables:
 * `lexeme_grammatical_category`
 * `lexical_category`
 
-The RDBMS is **MySQL**. The collation is **utf8mb4**.
+## 1.1 Software
 
-## 1.1 RDBMS
-
-The RDBMS is **MySQL**.
+The application under development currently uses **MySQL**.
 
 ## 1.2 Collation
 
-The collation is **utf8mb4**. Note that the `utf8` collation does [not](https://mathiasbynens.be/notes/mysql-utf8mb4)  support the full range of Unicode in MySQL.
+The collation is **utf8mb4**. Note that the `utf8` collation in MySQL does [not](https://dev.mysql.com/doc/refman/5.5/en/charset-unicode-utf8mb4.html) support the full range of Unicode (in particular, characters outside the basic multilingual plane are lost). Since this is a multi-language application, having full Unicode support is critical.
 
 ```SQL
 ALTER DATABASE `lexeme` CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
