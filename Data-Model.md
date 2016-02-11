@@ -15,11 +15,11 @@ Word data is stored in an SQL database with 8 tables:
 
 ## 1.1 Software
 
-The application under development currently uses **MySQL**.
+The application under development currently uses **MySQL 5.7.11**.
 
 ## 1.2 Collation
 
-The collation is **utf8mb4**. Note that the `utf8` collation in MySQL does [not](https://dev.mysql.com/doc/refman/5.5/en/charset-unicode-utf8mb4.html) support the full range of Unicode (in particular, characters outside the basic multilingual plane are lost). Since this is a multi-language application, having full Unicode support is critical.
+The collation is `utf8mb4`. Note that the `utf8` collation in MySQL does [not](https://dev.mysql.com/doc/refman/5.5/en/charset-unicode-utf8mb4.html) support the full range of Unicode (in particular, characters outside the basic multilingual plane are lost). Since this is a multi-language application, having full Unicode support is critical.
 
 ```SQL
 ALTER DATABASE `lexeme` CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
