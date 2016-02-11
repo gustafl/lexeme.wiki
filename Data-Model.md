@@ -4,31 +4,31 @@
 
 Word data is stored in an SQL database with 8 tables:
 
-* `GrammaticalCategory`
-* `Grammeme`
-* `Inflection`
-* `Inflection-GrammaticalCategory`
-* `Language`
-* `Lexeme`
-* `Lexeme-GrammaticalCategory`
-* `LexicalCategory`
+* `grammatical_category`
+* `grammeme`
+* `inflection`
+* `inflection_grammatical_category`
+* `language`
+* `lexeme`
+* `lexeme_grammatical_category`
+* `lexical_category`
 
 The RDBMS is **MySQL**. The collation is **utf8mb4**.
 
 ## 1.1 Overview
 
-Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `Inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they based on.
+Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they based on.
 
-Both lexemes and inflections may have grammatical categories (e.g. case, tense, number, or person), most of which are enumerations of values. The categories are stored in the `GrammaticalCategory` table, and their values are stored in the `Grammeme` table.
+Both lexemes and inflections may have grammatical categories (e.g. case, tense, number, or person), most of which are enumerations of values. The categories are stored in the `grammatical_category` table, and their values are stored in the `grammeme` table. Grammemes are values of grammatical categories (e.g. _singular_ is a grammeme of the _number_ category).
 
 # 2. Tables
 
-## 2.1 GrammaticalCategory
+## 2.1 grammatical_category
 
 ### 2.1.1 Fields
 
-| Name | Type        | UN | AI | PK |
-|------|-------------|----|----|----|
+|      | Type        | UN | AI | PK |
+|------|-------------|:--:|:--:|:--:|
 | id   | tinyint(3)  | X  | X  | X  |
 | name | varchar(50) |    |    |    |
 
@@ -36,6 +36,8 @@ Both lexemes and inflections may have grammatical categories (e.g. case, tense, 
 
 Grammatical categories come in at least three variations:
 
-1 Named enumerations.
-1 Unnamed enumerations.
-1 Named properties.
+1. Named enumerations, like the grammatical category _number_, with the grammemes _singular_ and _plural_.
+1. Unnamed enumerations, like the grammatical category for _proper_ and _common nouns_. Here, _proper_ and _common_ are grammemes of an unnamed category.
+1. Named properties, like _mass noun_ (e.g. grass or hair). These are booleans rather than enumerations.
+
+In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `grammeme` table is not used.
