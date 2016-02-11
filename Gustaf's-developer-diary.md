@@ -1,3 +1,12 @@
+## 2016-02-11
+
+Things did not stand still during my abscence from the diary. Some news:
+
+* I wrote and published a data model. I wrote the SQL while staying in Bordeaux in October, and now it's formally defined and described in a spec. At last something to show!
+* I learned the DOM (again, after 15+ years). And yes, it _is_ a mess, even in its 4th incarnation! I got so frustrated reading the spec that I started a new GitHub project named DOM2020 (which will contain a JavaScript library with an idealized DOM).
+* I learned the Range API and Selection API, both related to DOM.
+* I continued studying JavaScript.
+
 ## 2016-01-31
 
 This library will surely come in handy:
