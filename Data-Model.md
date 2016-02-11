@@ -4,14 +4,14 @@
 
 Word data is stored in an SQL database with 8 tables:
 
-* [`grammatical_category`]
-* [`grammeme`]
-* [`inflection`]
-* [`inflection_grammatical_category`]
-* [`language`]
-* [`lexeme`]
-* [`lexeme_grammatical_category`]
-* [`lexical_category`]
+* `grammatical_category`
+* `grammeme`
+* `inflection`
+* `inflection_grammatical_category`
+* `language`
+* `lexeme`
+* `lexeme_grammatical_category`
+* `lexical_category`
 
 ## 1.1 Software
 
@@ -176,7 +176,8 @@ CREATE TABLE `language` (
   UNIQUE KEY `code` (`code`)
 )
 ```
-### 2.5.2 Description
+
+### 2.5.3 Description
 
 This table hosts the languages used for lexemes (and by extension inflections). Languages are stored in two forms: as title-cased names (e.g. "English"), and as two-letter ISO 639-1 codes (e.g. "en").
 
