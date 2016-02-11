@@ -38,7 +38,17 @@ The following abbriviations are used below:
 | id   | tinyint(3)  | X  | X  | X  |
 | name | varchar(50) |    |    |    |
 
-### 2.1.2 Description
+### 2.1.2 SQL
+
+```SQL
+CREATE TABLE `grammatical_category` (
+  `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(50) NOT NULL,
+  PRIMARY KEY (`id`)
+)
+```
+
+### 2.1.3 Description
 
 Grammatical categories come in at least three variations:
 
@@ -60,6 +70,19 @@ Of course, different languages have different sets of grammatical categories and
 | grammatical_category | tinyint(3)  | X  |    |    |
 | name                 | varchar(50) |    |    |    |
 
+### 2.2.2 SQL
+
+```SQL
+CREATE TABLE `grammeme` (
+  `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
+  `grammatical_category` tinyint(3) unsigned NOT NULL,
+  `name` varchar(50) NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `grammatical_category_fk_idx` (`grammatical_category`),
+  CONSTRAINT `grammeme_grammatical_category_fk` FOREIGN KEY (`grammatical_category`) REFERENCES `grammatical_category` (`id`)
+)
+```
+
 ### 2.2.2 Description
 
 Grammemes are the values of grammatical categories. Most often, there will be an enumeration of values for each grammatical category. Grammemes belonging to the same grammatical category are grouped using the `grammatical_category` field, which is a reference to `grammatical_category.id`. Some grammatical categories have no grammemes.
@@ -78,3 +101,46 @@ Grammemes are the values of grammatical categories. Most often, there will be an
 ### 2.3.2 Description
 
 Inflections are the variants of a word. The noun _houses_ is an inflection of the root word house. The verb _ran_ is an inflection of the root word _run_. In a sense, the root maybe seen as just another inflection, but in this model it is stored separately in the _lexeme_ table. Each inflection refer back to its root using the `lexeme` field, which maps to lexeme.id`. Each inflection is stored with its spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)).
+
+## 2.4 inflection_grammatical_category
+
+### 2.4.1 Fields
+
+| Name                 | Type         | UN | AI | PK |
+|----------------------|--------------|:--:|:--:|:--:|
+| inflection           | int(10)      | X  |    | X  |
+| grammatical_category | tinyint(3)   | X  |    | X  |
+
+### 2.4.2 Description
+
+This is a mapping table describing the many-to-many relationship between inflections and grammatical categories. One inflection may have many grammatical categories and many grammatical categories may be shared by many inflections.
+
+## 2.5 language
+
+### 2.5.1 Fields
+
+| Name | Type        | UN | AI | PK |
+|------|-------------|:--:|:--:|:--:|
+| id   | tinyint(3)  | X  | X  | X  |
+| name | varchar(50) | X  |    | X  |
+| code | varchar(5)  | X  |    | X  |
+
+### 2.5.2 Description
+
+This table hosts the languages used for lexemes (and by extension inflections). Languages are stored in two forms: as title-cased names (e.g. "English"), and as two-letter ISO 639-1 codes (e.g. "en").
+
+## 2.6 lexeme
+
+### 2.6.1 Fields
+
+| Name             | Type          | UN | AI | PK |
+|------------------|---------------|:--:|:--:|:--:|
+| id               | int(10)       | X  | X  | X  |
+| language         | tinyint(3)    | X  |    |    |
+| lexical_category | tinyint(3)    | X  |    |    |
+| spelling         | varchar(100)  | X  |    |    |
+| pronounciation   | varchar(100)  | X  |    |    |
+
+### 2.6.2 Description
+
+The lexeme table is the most central in the model, by . Here, root words (the dictionary form)
