@@ -23,11 +23,17 @@ Both lexemes and inflections may have grammatical categories (e.g. case, tense, 
 
 # 2. Tables
 
+The following abbriviations are used below:
+
+* UN = unsigned
+* AI = auto-increment
+* PK = primary-key
+
 ## 2.1 grammatical_category
 
 ### 2.1.1 Fields
 
-|      | Type        | UN | AI | PK |
+| Name | Type        | UN | AI | PK |
 |------|-------------|:--:|:--:|:--:|
 | id   | tinyint(3)  | X  | X  | X  |
 | name | varchar(50) |    |    |    |
@@ -40,4 +46,20 @@ Grammatical categories come in at least three variations:
 1. Unnamed enumerations, like the grammatical category for _proper_ and _common nouns_. Here, _proper_ and _common_ are grammemes of an unnamed category.
 1. Named properties, like _mass noun_ (e.g. grass or hair). These are booleans rather than enumerations.
 
-In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `grammeme` table is not used.
+In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `name` field is  used while the `grammeme` table is not. 
+
+Of course, different languages have different sets of grammatical categories and grammemes. These two tables are language-agnostic, and only stores the linguistic terms regardless of language.
+
+## 2.2 grammeme
+
+### 2.2.1 Fields
+
+| Name                 | Type        | UN | AI | PK |
+|----------------------|-------------|:--:|:--:|:--:|
+| id                   | tinyint(3)  | X  | X  | X  |
+| grammatical_category | tinyint(3)  | X  |    |    |
+| name                 | varchar(50) |    |    |    |
+
+### 2.2.2 Description
+
+Grammemes are the values of grammatical categories. Most often, there will be an enumeration of values for each grammatical category. Grammemes belonging to the same grammatical category are grouped using the `grammatical_category` field, which is a reference to `grammatical_category.id`. Some grammatical categories have no grammemes.
