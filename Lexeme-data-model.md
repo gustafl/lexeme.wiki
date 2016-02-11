@@ -25,7 +25,7 @@ The collation is `utf8mb4`. Note that the `utf8` collation in MySQL does [not](h
 ALTER DATABASE `lexeme` CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 ```
 
-## 1.1 Overview
+## 1.3 Overview
 
 Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they're based on.
 
