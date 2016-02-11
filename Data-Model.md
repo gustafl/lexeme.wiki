@@ -4,14 +4,14 @@
 
 Word data is stored in an SQL database with 8 tables:
 
-* `grammatical_category`
-* `grammeme`
-* `inflection`
-* `inflection_grammatical_category`
-* `language`
-* `lexeme`
-* `lexeme_grammatical_category`
-* `lexical_category`
+* [`grammatical_category`]
+* [`grammeme`]
+* [`inflection`]
+* [`inflection_grammatical_category`]
+* [`language`]
+* [`lexeme`]
+* [`lexeme_grammatical_category`]
+* [`lexical_category`]
 
 ## 1.1 Software
 
@@ -126,7 +126,7 @@ CREATE TABLE `inflection` (
 
 ### 2.3.3 Description
 
-Inflections are the variants of a word. The noun _houses_ is an inflection of the root word _house_. The verb _ran_ is an inflection of the root word _run_. In a sense, the root is just another variant of the word, but in this model roots are stored separately in the _lexeme_ table. Each inflection refer back to its root using the `lexeme` field, which maps to lexeme.id`. Each inflection is stored with its spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)).
+Inflections are the variants of a word. The noun _houses_ is an inflection of the root word _house_. The verb _ran_ is an inflection of the root word _run_. In a sense, the root is just another variant of the word, but in this model roots are stored separately in the `lexeme` table. Each inflection refer back to its root using the `lexeme` field, which maps to lexeme.id`. Each inflection is stored with its spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)).
 
 ## 2.4 inflection_grammatical_category
 
