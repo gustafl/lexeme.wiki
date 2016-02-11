@@ -153,7 +153,7 @@ CREATE TABLE `inflection_grammatical_category` (
 
 ### 2.4.3 Description
 
-This is a mapping table describing the many-to-many relationship between inflections and grammatical categories. One inflection may have many grammatical categories and many grammatical categories may be shared by many inflections.
+This is a mapping table describing the many-to-many relationship between inflections and grammatical categories. One inflection may have many grammatical categories and one grammatical category may be shared by many inflections.
 
 ## 2.5 language
 
@@ -239,7 +239,7 @@ CREATE TABLE `lexeme_grammatical_category` (
 
 ### 2.7.3 Description
 
-This is a mapping table describing the many-to-many relationship between lexemes and grammatical categories. Contrary to some lingustic models, this model argues that lexemes themselves (not only their inflections) have grammatical categories. For instance, the grammatical category _gender_ is not a property of the inflection, but of the lexeme. One lexeme may have many grammatical categories and many grammatical categories may be shared by many lexemes.
+This is a mapping table describing the many-to-many relationship between lexemes and grammatical categories. Contrary to some lingustic models, this model argues that lexemes themselves (not only their inflections) have grammatical categories. For instance, the grammatical category _gender_ is not a property of the inflection, but of the lexeme. One lexeme may have many grammatical categories and one grammatical category may be shared by many lexemes.
 
 ## 2.8 lexical_category
 
