@@ -179,7 +179,7 @@ CREATE TABLE `language` (
 
 ### 2.5.3 Description
 
-This table hosts the languages used for lexemes (and by extension inflections). Languages are stored in two forms: as title-cased names (e.g. "English"), and as two-letter ISO 639-1 codes (e.g. "en").
+This table hosts the languages used for lexemes (and by extension inflections). Languages are stored in two forms: as title-cased names (e.g. "English"), and as two-letter [ISO 639-1](https://www.loc.gov/standards/iso639-2/php/code_list.php) codes (e.g. "en").
 
 ## 2.6 lexeme
 
