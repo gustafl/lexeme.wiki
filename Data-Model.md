@@ -63,3 +63,18 @@ Of course, different languages have different sets of grammatical categories and
 ### 2.2.2 Description
 
 Grammemes are the values of grammatical categories. Most often, there will be an enumeration of values for each grammatical category. Grammemes belonging to the same grammatical category are grouped using the `grammatical_category` field, which is a reference to `grammatical_category.id`. Some grammatical categories have no grammemes.
+
+## 2.3 inflection
+
+### 2.3.1 Fields
+
+| Name           | Type         | UN | AI | PK |
+|----------------|--------------|:--:|:--:|:--:|
+| id             | int(10)      | X  | X  | X  |
+| lexeme         | int(10)      | X  |    |    |
+| spelling       | varchar(100) |    |    |    |
+| pronounciation | varchar(100) |    |    |    |
+
+### 2.3.2 Description
+
+Inflections are the variants of a word. The noun _houses_ is an inflection of the root word house. The verb _ran_ is an inflection of the root word _run_. In a sense, the root maybe seen as just another inflection, but in this model it is stored separately in the _lexeme_ table. Each inflection refer back to its root using the `lexeme` field, which maps to lexeme.id`. Each inflection is stored with its spelling and pronounciation (using the [IPA](http://www.internationalphoneticalphabet.org/ipa-charts/ipa-symbols-chart-complete/)).
