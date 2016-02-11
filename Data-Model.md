@@ -27,7 +27,7 @@ ALTER DATABASE `lexeme` CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
 
 ## 1.1 Overview
 
-Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they based on.
+Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they're based on.
 
 Both lexemes and inflections may have grammatical categories (e.g. case, tense, number, or person), most of which are enumerations of values. The categories are stored in the `grammatical_category` table, and their values are stored in the `grammeme` table. Grammemes are values of grammatical categories (e.g. _singular_ is a grammeme of the _number_ category).
 
@@ -68,7 +68,7 @@ Grammatical categories come in at least three variations:
 
 In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `name` field is  used while the `grammeme` table is not. 
 
-Of course, different languages have different sets of grammatical categories and grammemes. These two tables are language-agnostic.
+Of course, different languages have different sets of grammatical categories and grammemes. These two tables are language-agnostic. In theory, there is a fixed set of grammatical categories to put in this table. In practice, the set will vary depending on which linguist you ask.
 
 ## 2.2 grammeme
 
@@ -96,6 +96,8 @@ CREATE TABLE `grammeme` (
 ### 2.2.3 Description
 
 Grammemes are the values of grammatical categories. Most often, there will be an enumeration of values for each grammatical category. Grammemes belonging to the same grammatical category are grouped using the `grammatical_category` field, which is a reference to `grammatical_category.id`. Some grammatical categories have no grammemes.
+
+As with grammatical categories, there is a theoretical set of grammemes available for the world's languages, but it's unlikely that this table will contain them all.
 
 ## 2.3 inflection
 
