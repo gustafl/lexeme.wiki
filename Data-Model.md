@@ -194,6 +194,7 @@ This table hosts the languages used for lexemes (and by extension inflections). 
 
 ### 2.6.2 SQL
 
+```SQL
 CREATE TABLE `lexeme` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `language` tinyint(3) unsigned NOT NULL,
@@ -206,6 +207,7 @@ CREATE TABLE `lexeme` (
   CONSTRAINT `lexeme_language_fk` FOREIGN KEY (`language`) REFERENCES `language` (`id`),
   CONSTRAINT `lexeme_lexical_category_fk` FOREIGN KEY (`lexical_category`) REFERENCES `lexical_category` (`id`)
 )
+```
 
 ### 2.6.3 Description
 
@@ -236,4 +238,37 @@ CREATE TABLE `lexeme_grammatical_category` (
 
 ### 2.7.3 Description
 
-This is a mapping table describing the many-to-many relationship between lexemes and grammatical categories. Contrary to some lingustic models, this model argues that lexemes themselves (not only their inflections) have grammatical categories. For instance, the grammatical category _gender_ is not a property of the inflection, but of the root word. One lexeme may have many grammatical categories and many grammatical categories may be shared by many lexemes.
+This is a mapping table describing the many-to-many relationship between lexemes and grammatical categories. Contrary to some lingustic models, this model argues that lexemes themselves (not only their inflections) have grammatical categories. For instance, the grammatical category _gender_ is not a property of the inflection, but of the lexeme. One lexeme may have many grammatical categories and many grammatical categories may be shared by many lexemes.
+
+## 2.8 lexical_category
+
+### 2.8.1 Fields
+
+| Name | Type        | UN | AI | PK |
+|------|-------------|:--:|:--:|:--:|
+| id   | tinyint(3)  | X  | X  | X  |
+| name | varchar(50) |    |    |    |
+
+### 2.8.2 SQL
+
+```SQL
+CREATE TABLE `lexical_category` (
+  `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
+  `name` varchar(50) NOT NULL,
+  PRIMARY KEY (`id`)
+)
+```
+
+### 2.8.3 Description
+
+Lexical categories (also known as _parts of speech_) is the basic classification of words into nouns, verbs, adjectives, etc. The exact set of lexical categories need not be specified normatively here, but most linguists seem to agree that there are nine categories:
+
+* nouns
+* pronouns
+* adjectives
+* determiners
+* verbs
+* adverbs
+* prepositions
+* conjunctions
+* interjections
