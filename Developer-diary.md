@@ -1,3 +1,7 @@
+## 2016-02-12
+
+Hurrah! The first code commit. Only the SQL so far. The database specification is finished too.
+
 ## 2016-02-11
 
 Things did not stand still during my abscence from the diary. Some news:
