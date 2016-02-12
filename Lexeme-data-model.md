@@ -175,7 +175,7 @@ CREATE TABLE `language` (
   `name` varchar(50) NOT NULL,
   `code` varchar(5) NOT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY `code` (`code`)
+  UNIQUE KEY `code_idx` (`code`)
 );
 ```
 
