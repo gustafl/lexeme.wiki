@@ -383,4 +383,3 @@ Lexical categories (also known as _parts of speech_) is the basic classification
 * prepositions
 * conjunctions
 * interjections
-
