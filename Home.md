@@ -1,2 +1,2 @@
-* [Lexeme data model](https://github.com/gustafl/Lexeme/wiki/Lexeme-data-model)
-* [Gustaf's developer diary](https://github.com/gustafl/LearningWords/wiki/Gustaf's-developer-diary)
+* [Database specification](https://github.com/gustafl/Lexeme/wiki/Lexeme-database-specification)
+* [Developer diary](https://github.com/gustafl/LearningWords/wiki/Gustaf's-developer-diary)
