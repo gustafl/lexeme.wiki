@@ -35,6 +35,7 @@ Both lexemes and inflections may have grammatical categories (e.g. case, tense, 
 
 The following abbriviations are used below:
 
+* NN = not null
 * UN = unsigned
 * AI = auto-increment
 * PK = primary-key
@@ -43,10 +44,10 @@ The following abbriviations are used below:
 
 ### 2.1.1 Fields
 
-| Name | Type        | UN | AI | PK |
-|------|-------------|:--:|:--:|:--:|
-| id   | tinyint(3)  | X  | X  | X  |
-| name | varchar(50) |    |    |    |
+| Name | Type        | NN | UN | AI | PK | UK |
+|------|-------------|:--:|:--:|:--:|:--:|:--:|
+| id   | tinyint(3)  | X  | X  | X  | X  |    |
+| name | varchar(50) | X  |    |    |    |    |
 
 ### 2.1.2 SQL
 
@@ -55,7 +56,7 @@ CREATE TABLE `grammatical_category` (
   `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
   `name` varchar(50) NOT NULL,
   PRIMARY KEY (`id`)
-)
+);
 ```
 
 ### 2.1.3 Description
@@ -74,11 +75,11 @@ Of course, different languages have different sets of grammatical categories and
 
 ### 2.2.1 Fields
 
-| Name                 | Type        | UN | AI | PK |
-|----------------------|-------------|:--:|:--:|:--:|
-| id                   | tinyint(3)  | X  | X  | X  |
-| grammatical_category | tinyint(3)  | X  |    |    |
-| name                 | varchar(50) |    |    |    |
+| Name                 | Type        | NN | UN | AI | PK |
+|----------------------|-------------|:--:|:--:|:--:|:--:|:--:|
+| id                   | tinyint(3)  | X  | X  | X  | X  |    |
+| grammatical_category | tinyint(3)  | X  | X  |    |    |    |
+| name                 | varchar(50) | X  |    |    |    |    |
 
 ### 2.2.2 SQL
 
@@ -90,7 +91,7 @@ CREATE TABLE `grammeme` (
   PRIMARY KEY (`id`),
   KEY `grammatical_category_fk_idx` (`grammatical_category`),
   CONSTRAINT `grammeme_grammatical_category_fk` FOREIGN KEY (`grammatical_category`) REFERENCES `grammatical_category` (`id`)
-)
+);
 ```
 
 ### 2.2.3 Description
@@ -103,12 +104,12 @@ As with grammatical categories, there is a theoretical set of grammemes availabl
 
 ### 2.3.1 Fields
 
-| Name           | Type         | UN | AI | PK |
-|----------------|--------------|:--:|:--:|:--:|
-| id             | int(10)      | X  | X  | X  |
-| lexeme         | int(10)      | X  |    |    |
-| spelling       | varchar(100) |    |    |    |
-| pronounciation | varchar(100) |    |    |    |
+| Name           | Type         | NN | UN | AI | PK |
+|----------------|--------------|:--:|:--:|:--:|:--:|:--:|
+| id             | int(10)      | X  | X  | X  | X  |    |
+| lexeme         | int(10)      | X  | X  |    |    |    |
+| spelling       | varchar(100) | X  |    |    |    |    |
+| pronounciation | varchar(100) |    |    |    |    |    |
 
 ### 2.3.2 SQL
 
@@ -117,11 +118,11 @@ CREATE TABLE `inflection` (
   `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
   `lexeme` int(10) unsigned NOT NULL,
   `spelling` varchar(100) NOT NULL,
-  `pronounciation` varchar(100) NOT NULL,
+  `pronounciation` varchar(100),
   PRIMARY KEY (`id`),
   KEY `lexeme_fk_idx` (`lexeme`),
   CONSTRAINT `inflection_lexeme_fk` FOREIGN KEY (`lexeme`) REFERENCES `lexeme` (`id`)
-)
+);
 ```
 
 ### 2.3.3 Description
@@ -132,10 +133,10 @@ Inflections are the variants of a word. The noun _houses_ is an inflection of th
 
 ### 2.4.1 Fields
 
-| Name                 | Type         | UN | AI | PK |
-|----------------------|--------------|:--:|:--:|:--:|
-| inflection           | int(10)      | X  |    | X  |
-| grammatical_category | tinyint(3)   | X  |    | X  |
+| Name                 | Type         | NN | UN | AI | PK | UQ |
+|----------------------|--------------|:--:|:--:|:--:|:--:|:--:|
+| inflection           | int(10)      | X  | X  |    | X  |    |
+| grammatical_category | tinyint(3)   | X  | X  |    | X  |    |
 
 ### 2.4.2 SQL
 
@@ -148,7 +149,7 @@ CREATE TABLE `inflection_grammatical_category` (
   KEY `grammatical_category_fk_idx` (`grammatical_category`),
   CONSTRAINT `inflection_grammatical_category_grammatical_category_fk` FOREIGN KEY (`grammatical_category`) REFERENCES `grammatical_category` (`id`),
   CONSTRAINT `inflection_grammatical_category_inflection_fk` FOREIGN KEY (`inflection`) REFERENCES `inflection` (`id`)
-)
+);
 ```
 
 ### 2.4.3 Description
@@ -159,11 +160,11 @@ This is a mapping table describing the many-to-many relationship between inflect
 
 ### 2.5.1 Fields
 
-| Name | Type        | UN | AI | PK |
-|------|-------------|:--:|:--:|:--:|
-| id   | tinyint(3)  | X  | X  | X  |
-| name | varchar(50) | X  |    | X  |
-| code | varchar(5)  | X  |    | X  |
+| Name | Type        | NN | UN | AI | PK | UQ |
+|------|-------------|:--:|:--:|:--:|:--:|:--:|
+| id   | tinyint(3)  | X  | X  | X  | X  |    |
+| name | varchar(50) | X  | X  |    | X  |    |
+| code | varchar(5)  | X  | X  |    | X  | X  |
 
 ### 2.5.2 SQL
 
@@ -174,7 +175,7 @@ CREATE TABLE `language` (
   `code` varchar(5) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `code` (`code`)
-)
+);
 ```
 
 ### 2.5.3 Description
@@ -185,13 +186,13 @@ This table hosts the languages used for lexemes (and by extension inflections). 
 
 ### 2.6.1 Fields
 
-| Name             | Type          | UN | AI | PK |
-|------------------|---------------|:--:|:--:|:--:|
-| id               | int(10)       | X  | X  | X  |
-| language         | tinyint(3)    | X  |    |    |
-| lexical_category | tinyint(3)    | X  |    |    |
-| spelling         | varchar(100)  | X  |    |    |
-| pronounciation   | varchar(100)  | X  |    |    |
+| Name             | Type          | NN | UN | AI | PK | UQ |
+|------------------|---------------|:--:|:--:|:--:|:--:|:--:|
+| id               | int(10)       | X  | X  | X  | X  |    |
+| language         | tinyint(3)    | X  | X  |    |    |    |
+| lexical_category | tinyint(3)    | X  | X  |    |    |    |
+| spelling         | varchar(100)  | X  |    |    |    |    |
+| pronounciation   | varchar(100)  |    |    |    |    |    |
 
 ### 2.6.2 SQL
 
@@ -201,13 +202,13 @@ CREATE TABLE `lexeme` (
   `language` tinyint(3) unsigned NOT NULL,
   `lexical_category` tinyint(3) unsigned NOT NULL,
   `spelling` varchar(100) NOT NULL,
-  `pronounciation` varchar(100) NOT NULL,
+  `pronounciation` varchar(100),
   PRIMARY KEY (`id`),
   KEY `language_fk_idx` (`language`),
   KEY `lexical_category_fk_idx` (`lexical_category`),
   CONSTRAINT `lexeme_language_fk` FOREIGN KEY (`language`) REFERENCES `language` (`id`),
   CONSTRAINT `lexeme_lexical_category_fk` FOREIGN KEY (`lexical_category`) REFERENCES `lexical_category` (`id`)
-)
+);
 ```
 
 ### 2.6.3 Description
@@ -218,10 +219,10 @@ The lexeme table is the most central, due to its number of relations. Words are 
 
 ### 2.7.1 Fields
 
-| Name                 | Type         | UN | AI | PK |
-|----------------------|--------------|:--:|:--:|:--:|
-| lexeme               | int(10)      | X  |    | X  |
-| grammatical_category | tinyint(3)   | X  |    | X  |
+| Name                 | Type         | NN | UN | AI | PK | UQ |
+|----------------------|--------------|:--:|:--:|:--:|:--:|:--:|
+| lexeme               | int(10)      | X  | X  |    | X  |    |
+| grammatical_category | tinyint(3)   | X  | X  |    | X  |    |
 
 ### 2.7.2 SQL
 
@@ -234,7 +235,7 @@ CREATE TABLE `lexeme_grammatical_category` (
   KEY `grammatical_category_fk_idx` (`grammatical_category`),
   CONSTRAINT `lexeme_grammatical_category_grammatical_category_fk` FOREIGN KEY (`grammatical_category`) REFERENCES `grammatical_category` (`id`),
   CONSTRAINT `lexeme_grammatical_category_lexeme_fk` FOREIGN KEY (`lexeme`) REFERENCES `lexeme` (`id`)
-)
+);
 ```
 
 ### 2.7.3 Description
@@ -245,10 +246,10 @@ This is a mapping table describing the many-to-many relationship between lexemes
 
 ### 2.8.1 Fields
 
-| Name | Type        | UN | AI | PK |
-|------|-------------|:--:|:--:|:--:|
-| id   | tinyint(3)  | X  | X  | X  |
-| name | varchar(50) |    |    |    |
+| Name | Type        | NN | UN | AI | PK | UQ |
+|------|-------------|:--:|:--:|:--:|:--:|:--:|
+| id   | tinyint(3)  | X  | X  | X  | X  |    |
+| name | varchar(50) | X  |    |    |    |    |
 
 ### 2.8.2 SQL
 
@@ -257,7 +258,7 @@ CREATE TABLE `lexical_category` (
   `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
   `name` varchar(50) NOT NULL,
   PRIMARY KEY (`id`)
-)
+);
 ```
 
 ### 2.8.3 Description
