@@ -39,6 +39,7 @@ The following abbriviations are used below:
 * UN = unsigned
 * AI = auto-increment
 * PK = primary-key
+* UQ = unique
 
 ## 2.1 grammatical_category
 
