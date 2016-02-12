@@ -2,16 +2,26 @@
 
 # 1. Database
 
-Word data is stored in an SQL database with 8 tables:
+The purpose of this SQL database is to store lexemes and their inflections in multiple languages. Each lexeme or inflection has a number of lexical or grammatical properties. The database keeps track of which of these properties are relevant for each language. Data is organized in 10 tables.
 
 * `grammatical_category`
 * `grammeme`
 * `inflection`
 * `inflection_grammatical_category`
 * `language`
+* `language_grammatical_category`
+* `language_grammeme`
 * `lexeme`
 * `lexeme_grammatical_category`
 * `lexical_category`
+
+These tables may be grouped into three categories:
+
+![Lexeme data model groups](http://gustaf.us/dev/lexeme/lexeme_data_model_groups.png)
+
+Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they're based on.
+
+Both lexemes and inflections may have grammatical categories (e.g. case, tense, number, or person), most of which are enumerations of values. The categories are stored in the `grammatical_category` table, and their values are stored in the `grammeme` table. Grammemes are values of grammatical categories (e.g. _singular_ is a grammeme of the _number_ category).
 
 ## 1.1 Software
 
@@ -22,14 +32,10 @@ The application under development currently uses **MySQL 5.7.11**.
 The collation is `utf8mb4`. Note that the `utf8` collation in MySQL does [not](https://dev.mysql.com/doc/refman/5.5/en/charset-unicode-utf8mb4.html) support the full range of Unicode (in particular, characters outside the basic multilingual plane are lost). Since this is a multi-language application, having full Unicode support is critical.
 
 ```SQL
-ALTER DATABASE `lexeme` CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
+CREATE DATABASE `lexeme` DEFAULT CHARACTER SET utf8mb4 DEFAULT COLLATE utf8mb4_unicode_ci;
+
+USE `lexeme`;
 ```
-
-## 1.3 Overview
-
-Words are stored in lexical (dictionary) form and inflection forms. The lexical form is stored in the `Lexeme` table, and inflections are stored in the `inflection` table. Each lexeme is stored with its spelling, pronounciation (using phonetics), language and lexical category (also known as _parts of speech_). Inflections are also stored with their spelling and pronounciation, plus a reference to the lexeme they're based on.
-
-Both lexemes and inflections may have grammatical categories (e.g. case, tense, number, or person), most of which are enumerations of values. The categories are stored in the `grammatical_category` table, and their values are stored in the `grammeme` table. Grammemes are values of grammatical categories (e.g. _singular_ is a grammeme of the _number_ category).
 
 # 2. Tables
 
