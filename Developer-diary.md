@@ -1,3 +1,7 @@
+## 2016-02-14
+
+Things start to come together now. Ideas I began sketching on months ago are now realized in code. I now have a populated database for lexemes and their inflections in place. I have a REST API to query it. Results are returned in either JSON or XML. But there are still bits and pieces which are not integrated into the project. Next up is AJAX code that will make use of the REST API.
+
 ## 2016-02-12
 
 Hurrah! The first code commit. Only the SQL so far. The database specification is finished too.
