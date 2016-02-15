@@ -1,3 +1,7 @@
+## 2016-02-15
+
+Everything is now committed to the project and I've started adding tasks to the issues list. Today I've been working on lexeme category selection in the GUI.
+
 ## 2016-02-14
 
 Things start to come together now. Ideas I began sketching on months ago are now realized in code. I now have a populated database for lexemes and their inflections in place. I have a REST API to query it. Results are returned in either JSON or XML. But there are still bits and pieces which are not integrated into the project. Next up is AJAX code that will make use of the REST API.
