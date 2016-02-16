@@ -1,6 +1,6 @@
 ## 2016-02-16
 
-I'm very happy with how the buttons turned out. Without planning it, I've developed a stylish framework for quick selections in forms. I still have to figure out how to make checkboxes and perhaps default selections, but the radio button mechanism I've created feels both novel and intuitive. I'll probably put it its own GitHub project.
+I'm very happy with how the buttons turned out. Without planning it, I've developed a stylish framework for radio button selections in forms. I still have to figure out how to make checkboxes and perhaps default selections, but the radio button mechanism I've created feels both novel and intuitive. It probably deserves its own GitHub project.
 
 ## 2016-02-15
 
