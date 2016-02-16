@@ -1,3 +1,7 @@
+## 2016-02-16
+
+I'm very happy with how the buttons turned out. Without planning it, I've developed a stylish framework for quick selections in forms. I still have to figure out how to make checkboxes and perhaps default selections, but the radio button mechanism I've created feels both novel and intuitive. I'll probably put it its own GitHub project.
+
 ## 2016-02-15
 
 Everything is now committed to the project and I've started adding tasks to the issues list. Today I've been working on lexeme category selection in the GUI, and the form in general. After discarding **jQuery UI** I came up with an innovative layout and function for the form, involving large animated buttons. It still needs some work, but I'm proud of the overall concept, and hope it can be completed.
