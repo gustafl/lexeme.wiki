@@ -1,6 +1,6 @@
 ## 2016-02-15
 
-Everything is now committed to the project and I've started adding tasks to the issues list. Today I've been working on lexeme category selection in the GUI.
+Everything is now committed to the project and I've started adding tasks to the issues list. Today I've been working on lexeme category selection in the GUI, and the form in general. After discarding **jQuery UI** I came up with an innovative layout and function for the form, involving large animated buttons. It still needs some work, but I'm proud of the overall concept, and hope it can be completed.
 
 ## 2016-02-14
 
