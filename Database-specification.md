@@ -6,7 +6,7 @@ The purpose of this database is to store lexemes and their inflections in multip
 
 ![Lexeme data model](http://gustaf.us/dev/lexeme/lexeme_data_model.png)
 
-Data is organized in 10 tables.
+Data is organized in 11 tables.
 
 * `grammatical_category`
 * `grammeme`
@@ -18,6 +18,7 @@ Data is organized in 10 tables.
 * `lexeme`
 * `lexeme_grammatical_category`
 * `lexical_category`
+* `translation`
 
 These tables may be grouped into three categories:
 
