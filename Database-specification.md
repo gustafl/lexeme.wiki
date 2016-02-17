@@ -24,7 +24,7 @@ These tables may be grouped into three categories:
 
 ![Lexeme database table groups](http://gustaf.us/dev/lexeme/lexeme_data_model_groups.png)
 
-And here's yet another view showing table relations without the fields:
+Next image is a simplified view showing table relations without the fields:
 
 ![Lexeme database table relation](http://gustaf.us/dev/lexeme/lexeme_data_model_relations.png)
 
