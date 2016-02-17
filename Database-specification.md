@@ -360,7 +360,7 @@ CREATE TABLE `translation` (
   `language` tinyint(3) unsigned NOT NULL,
   `translation` varchar(100) NOT NULL,
   PRIMARY KEY (`id`),
-  UNIQUE KEY `translation_idx` (`lexeme`,`language`,`translation`),
+  UNIQUE KEY `lexeme_language_translation_idx` (`lexeme`,`language`,`translation`),
   KEY `lexeme_fk_idx` (`lexeme`),
   KEY `language_fk_idx` (`language`),
   CONSTRAINT `translation_language_fk` FOREIGN KEY (`language`) REFERENCES `language` (`id`),
