@@ -51,10 +51,11 @@ The following abbriviations are used below:
 
 ### 2.1.1\. Fields
 
-| Name | Type        | NN | UN | AI | PK | UK |
-|------|-------------|:--:|:--:|:--:|:--:|:--:|
-| id   | tinyint(3)  | X  | X  | X  | X  |    |
-| name | varchar(50) | X  |    |    |    |    |
+| Name             | Type        | NN | UN | AI | PK | UK |
+|------------------|-------------|:--:|:--:|:--:|:--:|:--:|
+| id               | tinyint(3)  | X  | X  | X  | X  |    |
+| name             | varchar(50) | X  |    |    |    |    |
+| lexical_category | tinyint(3)  | X  | X  |    |    |    |
 
 ### 2.1.2\. SQL
 
@@ -62,7 +63,10 @@ The following abbriviations are used below:
 CREATE TABLE `grammatical_category` (
   `id` tinyint(3) unsigned NOT NULL AUTO_INCREMENT,
   `name` varchar(50) NOT NULL,
-  PRIMARY KEY (`id`)
+  `lexical_category` tinyint(3) unsigned NOT NULL,
+  PRIMARY KEY (`id`),
+  KEY `lexical_category_fk_idx` (`lexical_category`),
+  CONSTRAINT `grammatical_category_lexical_category_fk` FOREIGN KEY (`lexical_category`) REFERENCES `lexical_category` (`id`)
 );
 ```
 
@@ -74,7 +78,7 @@ Grammatical categories come in at least three variations:
 2. Unnamed enumerations, like the grammatical category for _proper_ and _common nouns_. Here, _proper_ and _common_ are grammemes of an unnamed category.
 3. Named properties, like _mass noun_ (e.g. grass or hair). These are booleans rather than enumerations.
 
-In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `name` field is  used while the `grammeme` table is not. 
+In the first case (which is the most common) the name of the grammatical category is stored in the `name` field, and the grammemes are stored in the `grammeme` table (which has a reference to this table). In the second case, the `name` field is left blank, but the grammemes are stored with the same ID reference to this table. In the third case, the `name` field is  used while the `grammeme` table is not.
 
 Of course, different languages have different sets of grammatical categories and grammemes. These two tables are language-agnostic. In theory, there is a fixed set of grammatical categories to put in this table. In practice, the set will vary depending on which linguist you ask.
 
@@ -334,3 +338,31 @@ Lexical categories (also known as _parts of speech_) is the basic classification
 * prepositions
 * conjunctions
 * interjections
+
+## 2.11\. translation
+
+### 2.11.1\. Fields
+
+| Name        | Type        | NN | UN | AI | PK | UQ |
+|-------------|-------------|:--:|:--:|:--:|:--:|:--:|
+| id          | tinyint(3)  | X  | X  | X  | X  |    |
+| lexeme      | tinyint(3)  | X  | X  |    |    | X  |
+| language    | tinyint(3)  | X  | X  |    |    | X  |
+| translation | varchar(50) | X  |    |    |    | X  |
+
+### 2.11.2\. SQL
+
+```SQL
+CREATE TABLE `translation` (
+  `id` tinyint(3) unsigned NOT NULL,
+  `lexeme` int(10) unsigned NOT NULL,
+  `language` tinyint(3) unsigned NOT NULL,
+  `translation` varchar(100) NOT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `translation_idx` (`lexeme`,`language`,`translation`)
+);
+```
+
+### 2.11.3\. Description
+
+Each lexeme may have multiple translations in one or more languages. Synonym translations in one language are stored in separate records.
