@@ -349,7 +349,7 @@ Lexical categories (also known as _parts of speech_) is the basic classification
 | id          | tinyint(3)  | X  | X  | X  | X  |    |
 | lexeme      | tinyint(3)  | X  | X  |    |    | X  |
 | language    | tinyint(3)  | X  | X  |    |    | X  |
-| translation | varchar(50) | X  |    |    |    | X  |
+| translation | varchar(100) | X  |    |    |    | X  |
 
 ### 2.11.2\. SQL
 
