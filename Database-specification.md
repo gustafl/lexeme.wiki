@@ -344,11 +344,11 @@ Lexical categories (also known as _parts of speech_) is the basic classification
 
 ### 2.11.1\. Fields
 
-| Name        | Type        | NN | UN | AI | PK | UQ |
-|-------------|-------------|:--:|:--:|:--:|:--:|:--:|
-| id          | tinyint(3)  | X  | X  | X  | X  |    |
-| lexeme      | tinyint(3)  | X  | X  |    |    | X  |
-| language    | tinyint(3)  | X  | X  |    |    | X  |
+| Name        | Type         | NN | UN | AI | PK | UQ |
+|-------------|--------------|:--:|:--:|:--:|:--:|:--:|
+| id          | tinyint(3)   | X  | X  | X  | X  |    |
+| lexeme      | int(10)      | X  | X  |    |    | X  |
+| language    | tinyint(3)   | X  | X  |    |    | X  |
 | translation | varchar(100) | X  |    |    |    | X  |
 
 ### 2.11.2\. SQL
