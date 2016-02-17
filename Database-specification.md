@@ -328,7 +328,7 @@ CREATE TABLE `lexical_category` (
 
 ### 2.10.3\. Description
 
-Lexical categories (also known as _parts of speech_) is the basic classification of words into nouns, verbs, adjectives, etc. The exact set of lexical categories need not be specified normatively here, but most linguists seem to agree that there are nine categories:
+Lexical categories (also known as _parts of speech_) is the basic classification of words into nouns, verbs, adjectives, etc. The set of lexical categories is assumed to be the same for every language.
 
 * nouns
 * pronouns
