@@ -1,6 +1,6 @@
 ## 2016-02-17
 
-I came about as far as I expected today. I did some updates to the database and REST API, and then I had my first real AJAX experience. And what an experience! The current implementation has one AJAX call that prepares a set of other AJAX calls, that returns in any order, from which I need to build an ordered form. Maybe I'm over-complicating things; maybe I could make it all in one call? In any case, it's going well, and I really look forward to see it working tomorrow. Yes, that is the target for tomorrow: get the dynamic form builder code working.
+I came about as far as I expected today. I did some updates to the database and REST API, and then I had my first real AJAX experience. And what an experience! The current implementation has one AJAX call that prepares a set of other AJAX calls, that returns in any order, from which I need to build an ordered form... Maybe I'm over-complicating things; maybe I could make it all in one call? In any case, it's going well, and I really look forward to see it working tomorrow. Yes, that is the target for tomorrow: get the dynamic form builder code working.
 
 ## 2016-02-16
 
