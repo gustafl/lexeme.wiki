@@ -1,6 +1,10 @@
 ## 2016-02-18
 
-I didn't come quite as far today as I had hoped. Buttons are loaded alright now, but their click handlers are wrecked somehow. Not sure why, but I need to take a good look at the `scripts.js` file and make sure things happen in the right order. Hopefully, I will have it sorted out tomorrow, because I'm impatient to continue with other issues.
+I didn't come quite as far today as I had hoped. Buttons are loaded alright now, but their click handlers are wrecked somehow. Not sure why, but I need to take a good look at the `scripts.js` file and make sure things happen in the right order. Hopefully, I will have it sorted out tomorrow, because I'm impatient to continue with other issues. The goal for tomorrow is
+
+1. an overhaul of the `scripts.js` file to make buttons come alive,
+1. make word highlighting work (no persistence), and
+1. design and implement the checkbox/toggle mechanism.
 
 ## 2016-02-17
 
