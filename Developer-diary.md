@@ -1,3 +1,7 @@
+## 2016-02-19
+
+Today I didn't come nearly as far as I had wanted. I diverted a bit from the plan and watched one half of the PluralSight course on **Chrome Developer Tools**. It was well worth it and just what I needed. I _did_ a complete overhaul of the `scripts.js` file, as planned, but the damn buttons still don't work! I solved a number of problems though. For instance, I solved the button border issue elegantly in CSS, so I could remove the overly complex JS solution I had made. But the toggling of buttons on the form is just _impossibly_ complex. Still, it always feels like I'm closer than ever. I also came up with a few design ideas for the important _Add translation_ and _Add inflection_ buttons.
+
 ## 2016-02-18
 
 I didn't come quite as far today as I had hoped. Buttons are loaded alright now, but their click handlers are wrecked somehow. Not sure why, but I need to take a good look at the `scripts.js` file and make sure things happen in the right order. Hopefully, I will have it sorted out tomorrow, because I'm impatient to continue with other issues. The goal for tomorrow is
