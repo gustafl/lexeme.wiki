@@ -7,7 +7,7 @@ Yesterday, I began to doubt this project. I solved the issue regarding dynamic l
 * I came up with a great solution for how to handle compound words.
 * I found a perfectly valid reason to drop Internet Explorer support.
 
-Finally, I added lots of new planned issues to the project. For every issue I close, I add a number of new ones. So the **0.1.0** release is seemingly further away today than several days ago, even I've closed a number of important issues. 
+Finally, I added lots of future tasks to the project. For every issue I close, I add a number of new ones. So the **0.1.0** release is seemingly further away today than several days ago, even I've closed a number of important issues. 
 
 The goal for tomorrow is to evaluate a number of technologies for local data storage.
 
