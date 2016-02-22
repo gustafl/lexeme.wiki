@@ -1,4 +1,4 @@
 * [Introduction](Introduction)
-* [Browser support](../Browser-support)
-* [Database specification](../Database-specification)
-* [Developer diary](../Developer-diary)
+* [Browser support](Browser-support)
+* [Database specification](Database-specification)
+* [Developer diary](Developer-diary)
