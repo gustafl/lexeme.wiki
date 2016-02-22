@@ -1,3 +1,15 @@
+## 2016-02-21
+
+Yesterday, I began to doubt this project. I had at last solved the issues regarding the dynamic loading of form buttons (and in an way I'm happy about), but this longwinded issue has been really draining for my motivation. After solving the problem yesterday, progress was slow. So, I'm very happy to say that I've made some great progress today!
+
+* I implemented all aspects of selecting text, down to the smallest detail.
+* I implemented highlighting text.
+* I came up with a great solution for how to handle compound words.
+
+Finally, I added lots of new planned issues to the project. For every issue I close, I add a number of new ones. So the **0.1.0** release is seemingly further away today than several days ago, even I've closed a number of important issues. 
+
+The goal for tomorrow is to evaluate a number of technologies for local data storage.
+
 ## 2016-02-19
 
 Today I didn't come nearly as far as I had wanted. I diverted a bit from the plan and watched one half of the PluralSight course on **Chrome Developer Tools**. It was well worth it and just what I needed for the task at hand. I _did_ a complete overhaul of the `scripts.js` file as planned, but the damn buttons still don't work! I solved the button border issue, but the toggling of buttons on the form is _impossibly_ complex. Feels like the project hasn't moved for 2-3 days due to this issue. If it can't be solved, I'm giving up on the whole project, because the design is great and won't change.
@@ -6,8 +18,8 @@ Today I didn't come nearly as far as I had wanted. I diverted a bit from the pla
 
 I didn't come quite as far today as I had hoped. Buttons are loaded alright now, but their click handlers are wrecked somehow. Not sure why, but I need to take a good look at the `scripts.js` file and make sure things happen in the right order. Hopefully, I will have it sorted out tomorrow, because I'm impatient to continue with other issues. The goal for tomorrow is
 
-1. an overhaul of the `scripts.js` file to make buttons come alive,
-1. make word highlighting work (no persistence), and
+1. ~~an overhaul of the `scripts.js` file to make buttons come alive,~~
+1. ~~make word highlighting work (no persistence), and~~
 1. design and implement the checkbox/toggle mechanism.
 
 ## 2016-02-17
