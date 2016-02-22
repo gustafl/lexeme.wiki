@@ -1,2 +1,4 @@
-* [Database specification](https://github.com/gustafl/Lexeme/wiki/Database-specification)
-* [Developer diary](https://github.com/gustafl/Lexeme/wiki/Developer-diary)
+* [Introduction](../Introduction)
+* [Browser-support](../Browser-support)
+* [Database specification](../Database-specification)
+* [Developer diary](../Developer-diary)
