@@ -1,6 +1,6 @@
 ## 2016-02-21
 
-Yesterday, I began to doubt this project. I solved the issue regarding dynamic loading of form buttons, but this longwinded issue has been draining my motivation. After solving the problem yesterday, progress was slow. So, I'm very happy to say that I've made some great progress today!
+Yesterday, I began to doubt this project. I solved the issue regarding dynamic loading of form buttons, but this longwinded issue has been draining my motivation. After solving the problem yesterday, progress was slow. So I'm very happy to say that I've made some _great_ progress today!
 
 * I implemented all aspects of selecting text, down to the smallest detail.
 * I implemented highlighting text.
