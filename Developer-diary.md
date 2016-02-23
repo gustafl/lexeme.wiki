@@ -1,3 +1,7 @@
+## 2016-02-22
+
+Again, I seem to be loosing ground... Today I added 8 new issues, all in the **0.1.0** release. I postponed the data storage research and spent this day trying to get the basic workflow going. And I'm definitely closer today than yesterday, even though I'm still finding bugs. I started working on the auto-hightlight feature. It's challenging, but I hope it won't take too long. Apart from fixing bugs, this is the highest priority right now. After that, I'll go back to looking at alternatives for saving data.
+
 ## 2016-02-21
 
 Yesterday, I began to doubt this project. I solved the issue regarding dynamic loading of form buttons, but this longwinded issue has been draining my motivation. After solving the problem yesterday, progress was slow. So I'm very happy to say that I've made some _great_ progress today!
