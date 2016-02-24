@@ -1,4 +1,4 @@
-Lexeme will be built as an offline web application. For local data storage, the Web Storage standard will be used. This allows 2&nbsp;500&nbsp;000 double byte characters to be persisted on the user's harddisk. There will be three kinds of records within this application; one for each core table in the database:
+Lexeme will be built as an offline web application. For local data storage, the Web Storage standard will be used. This allows for 2&nbsp;500&nbsp;000 double byte characters to be persisted on the user's harddisk. There will be three kinds of records within this application; one for each core table in the database:
 
 * Lexeme
 * Inflection
