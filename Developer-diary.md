@@ -1,5 +1,17 @@
 ## 2016-02-22
 
+The 0.1.0 release is currently at **65%** finished -- higher than ever. Plenty of progress today, despite being rather tired.
+
+* I did some general code improvements.
+* I started a PluralSight course on how to structure JS code.
+* I decided against persisting word position data between sessions, and use the auto-highlighter throughout.
+* I decided to use **Web Storage** (the **Local Storage** flavor).
+* I defined the format for local storage in the wiki.
+
+So I'm quite happy with today's progress. I will start implementing local storage tomorrow. The auto-highlight feature is also prioritized.
+
+## 2016-02-22
+
 Again, I seem to be loosing ground... Today I added 8 new issues, all in the **0.1.0** release. I postponed the data storage research and spent this day trying to get the basic workflow going. And I'm definitely closer today than yesterday, even though I'm still finding bugs. I started working on the auto-hightlight feature (issue #52). It's challenging, but I hope it won't take too long. Apart from fixing bugs, auto-hightlight is the highest priority right now. After that, I'll go back to looking at alternatives for saving data.
 
 ## 2016-02-21
