@@ -1,4 +1,5 @@
 * [Introduction](Introduction)
 * [Browser support](Browser-support)
 * [Database specification](Database-specification)
+* [Local storage specification](Local-storage-specification)
 * [Developer diary](Developer-diary)
