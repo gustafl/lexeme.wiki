@@ -1,4 +1,4 @@
-## 2016-02-22
+## 2016-02-23
 
 The 0.1.0 release is currently at **65%** finished -- higher than ever. Plenty of progress today, despite being rather tired.
 
