@@ -4,7 +4,7 @@ Lexeme is built as a web application with a number of offline features. For loca
 * Inflection
 * Translation
 
-Records are stored in serialized JSON format, with heavily abbreviated property names for efficiency. The total capacity, including for lexemes, inflections and translations is roughly 25&nbsp;000, which should be more than enough for even the most diligent user.
+Records are stored in serialized JSON format, with heavily abbreviated property names for efficiency. The total capacity, including for lexemes, inflections and translations is calculated to at least 20&nbsp;000.
 
 ## Lexeme
 
