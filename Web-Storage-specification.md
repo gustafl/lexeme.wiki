@@ -4,7 +4,7 @@ Lexeme will be built as an offline web application. For local data storage, the 
 * Inflection
 * Translation
 
-Records are stored in serialized JSON format, with heavily abbreviated property names.
+Records are stored in serialized JSON format, with heavily abbreviated property names. The total capacity for lexemes, inflections and translations is roughly 25&nbsp;000, which should be more than enough for even the most diligent user.
 
 ## Lexeme
 
@@ -101,4 +101,3 @@ The uglified translation will hardly ever be longer than 100 double bytes.
 ```json
 {"ls":"avant","la":"en","tr":"before","td":"The antonym is après."}
 ```
-So, the total number of lexemes, inflections and translations in the 2,500,000 double bytes available for Web Storage is roughly 25,000. This should be more than enough for even the most diligent user.
