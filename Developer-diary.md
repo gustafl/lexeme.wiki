@@ -1,3 +1,11 @@
+## 2016-02-24
+
+Today was rather unproductive. I might have introduced new bugs while I made some uncomfortable changes in the code. The major things that happened today:
+
+* I moved the `data-selected` attribute from the `fieldset` to the `button` element.
+* I discovered how to restore a text selection made by the user.
+* I improved color handling in the stylesheets.
+
 ## 2016-02-23
 
 The 0.1.0 release is currently at **65%** finished -- higher than ever. Plenty of progress today, despite being rather tired.
