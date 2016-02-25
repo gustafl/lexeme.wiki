@@ -5,7 +5,7 @@ Today was rather unproductive. I might have introduced new bugs while I made som
 * I moved the `data-selected` attribute from the `fieldset` to the `button` element.
 * I discovered how to restore a text selection made by the user.
 * I improved color handling in the stylesheets.
-* I came up with the idea of caching the grammatical properties of a language in _Local Storage_.
+* I came up with the idea of caching the grammatical properties of a language in **Local Storage**.
 
 ## 2016-02-23
 
