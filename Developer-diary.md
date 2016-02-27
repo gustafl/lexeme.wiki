@@ -1,6 +1,6 @@
 ## 2016-02-26
 
-After two unproductive days, I made great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This required substatial changes in the stored procedure, the REST API and the client-side code. With this change, I think the application feels a lot more production-ready. I also managed to close the old issue of designing the checkbox-type buttons.
+After two unproductive days, I made great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This required substatial changes in the stored procedure, the REST API and the client-side code, but it was well worth it. I also managed to close the old issue of designing the checkbox-type buttons.
 
 ## 2016-02-24
 
