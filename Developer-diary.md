@@ -4,7 +4,7 @@ I made some great progress today. I rewrote the code for loading the buttons aga
 
 ## 2016-02-24
 
-Today was rather unproductive. I might have introduced new bugs while I made some uncomfortable changes in the code. The major things that happened today:
+Today was rather unproductive, and I may have introduced new bugs while I made some uncomfortable changes in the code. The major things that happened today:
 
 * I moved the `data-selected` attribute from the `fieldset` to the `button` element.
 * I discovered how to restore a text selection made by the user.
