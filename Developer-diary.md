@@ -1,6 +1,6 @@
 ## 2016-02-26
 
-After two unproductive days, I made great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This required substatial changes in the stored procedure, the REST API and the client-side code. It had to be done sooner or later. I also managed to close the old issue of designing the checkbox-type buttons.
+After two unproductive days, I made great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This required substatial changes in the stored procedure, the REST API and the client-side code. It had to be done sooner or later. I also managed to close the old issue of designing the checkbox-type buttons. I'm still coming up with new issues that need to be included in the 0.1.0 release, so I'm still around **65%** complete.
 
 ## 2016-02-24
 
