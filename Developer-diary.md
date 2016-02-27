@@ -1,3 +1,7 @@
+## 2016-02-26
+
+After a day more or less off, I had a very productive day today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This required substatial changes in the stored procedure, the REST API and the client-side code. With this change, I think the application feels a lot more production-ready. I also managed to close the old issue of designing the checkbox-type buttons.
+
 ## 2016-02-24
 
 Today was rather unproductive. I might have introduced new bugs while I made some uncomfortable changes in the code. The major things that happened today:
