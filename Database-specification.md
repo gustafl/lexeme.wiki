@@ -2,7 +2,7 @@
 
 # 1\. Database
 
-The purpose of this database is to store lexemes and their inflections in multiple languages. Each lexeme or inflection relates to a number of grammatical properties. Apart from storing words and their grammatical properties, the database also keeps track of which properties are relevant for each language.
+The purpose of this database is to store lexemes and their inflections and translations in multiple languages. Each lexeme or inflection relates to a number of grammatical properties. Apart from storing words and their grammatical properties, the database also keeps track of which properties are relevant for each language.
 
 ![Lexeme database](http://gustaf.us/dev/lexeme/lexeme_data_model.png)
 
