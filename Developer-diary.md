@@ -1,3 +1,7 @@
+## 2016-02-28
+
+Today I finally nailed the issues regarding state persistence of selections and highlights in the application. Bugs were cropping up here and there, and they all related to a few globals, which I've now tamed and defined with precision. The problem of highlighing and "unhighlighting" words turned out to be quite complex, but I seem to have solved it now.
+
 ## 2016-02-27
 
 Today I felt tired and didn't manage to do much. I implemented the `saveLexeme()` method and prepared for the rest of the **Local Storage** mechanism. I added some more grammar data to the database and realized that MongoDB may be a better database for this application. But I'll stick to MySQL until 0.2.0 at least.
