@@ -1,6 +1,6 @@
 ## 2016-02-27
 
-Today I felt tired and didn't manage to do much. I implemented the `saveLexeme()` method and prepared for the rest of the **Local Storage** mechanism.
+Today I felt tired and didn't manage to do much. I implemented the `saveLexeme()` method and prepared for the rest of the **Local Storage** mechanism. I added some more grammar data to the database and realized that MongoDB may be a better database for this application. But I'll stick to MySQL until 0.2.0 at least.
 
 ## 2016-02-26
 
