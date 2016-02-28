@@ -1,3 +1,7 @@
+## 2016-02-27
+
+Today I felt tired and didn't manage to do much. I implemented the `saveLexeme()` method and prepared for the rest of the **Local Storage** mechanism.
+
 ## 2016-02-26
 
 I made some great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This one task required substantial changes in the stored procedure, the REST API and the client-side code. But it had to be done sooner or later, and with this change, the application feels more production-ready. I also managed to close the old issue of designing the checkbox-type buttons. I'm still coming up with new issues that need to be included in the 0.1.0 release, however, so I'm still only around **70%** complete.
