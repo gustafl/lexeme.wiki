@@ -1,6 +1,6 @@
 ## Vision
 
-This web application, currently under development under the name **Lexeme**, presents a new form of computer-assisted language learning (CALL). While most CALL applications offer a prepared set of words and sentences, Lexeme will accept _any_ text in the foreign language as a starting point. The main vision is to allow a users to chose their own material for learning. For instance, a beginner of French could (if motivated enough) begin his language learning journey by reading _À la recherche du temps perdu_. Lexeme makes this dauting task much easier, by assisting the reader's memory.
+This web application, currently under development under the name **Lexeme**, presents a new form of computer-assisted language learning (CALL). While most CALL applications offer a prepared set of words and sentences, Lexeme will accept _any_ text in the foreign language as a starting point. The main vision is to allow a users to chose their own material for learning. For instance, a beginner of French could (if motivated enough) begin his language learning journey by reading Proust or Balzac. Lexeme makes this dauting task much easier, by assisting the reader's memory.
 
 Lexeme recognizes that vocabulary is more important than grammar, so it's mainly a vocabulary building tool. The user translates the text by registering words and translations in a personal dictionary. Lexeme makes no judgement on how much of the text needs to be translated for "success" -- texts are just raw material for building the dictionary, not levels in a game to complete.
 
