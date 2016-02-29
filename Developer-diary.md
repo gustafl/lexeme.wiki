@@ -1,6 +1,6 @@
 ## 2016-02-28
 
-Today I finally nailed the issues regarding state persistence of selections and highlights in the application. Bugs were cropping up here and there, and they all related to a few globals, which I've now tamed and defined with precision. The problem of highlighing and "unhighlighting" words turned out to be quite complex, but I seem to have solved it now. With this, the basic workflow of
+Today I finally nailed the issues regarding state persistence of selections and highlights. Bugs were cropping up here and there, and they all related to a few globals, which I've now tamed and defined with precision. The problem of highlighing and "unhighlighting" words turned out to be quite complex, but I seem to have solved it now. With this, the basic workflow of
 
 1. select word
 1. select lexical category
