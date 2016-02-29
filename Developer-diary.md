@@ -8,7 +8,7 @@ Today I finally nailed the issues regarding state persistence of selections and 
 1. save
 1. repeat
 
-feels pretty stable, for the first time. Next up is finishing the _Add translation_ and _Add inflection_ features.
+feels pretty stable, for the first time. Next up is finishing the _Add translation_ and _Add inflection_ features. I'm currenly at **76%** complete.
 
 ## 2016-02-27
 
