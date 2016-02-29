@@ -6,4 +6,4 @@ Lexeme recognizes that vocabulary is more important than grammar, so it's mainly
 
 Grammar is also important of course. While using the application, the user also learns to recognize words in their different forms, and even to describe the forms in grammatical terms. Words are color coded as to their function, which helps the user see word order patterns.
 
-The application will offer a rich visual feedback with tables and diagrams, and elements of gamification to make learning more fun. Texts can easily be swapped or imported from any source, as soon as the user desires to work on something new.
+The application will offer a rich visual feedback with tables and diagrams, and elements of gamification to make learning more fun. Documents can easily be swapped or imported from any source, as soon as the user desires to work on something new.
