@@ -1,10 +1,14 @@
-Lexeme is built as a web application with a number of offline features. For local data storage, the **Web Storage** standard will be used, in the **Local Storage** flavor. This allows for 2&nbsp;500&nbsp;000 double byte characters to be persisted on the user's harddisk. There will be three kinds of records within this application; one for each core table in the database:
+Lexeme is built as a web application with a number of offline features. For local data storage, the [Web Storage](https://www.w3.org/TR/2013/REC-webstorage-20130730/) standard is used, which allows for 2&nbsp;500&nbsp;000 double byte characters to be persisted on the user's harddisk. There are four kinds of records used by this application; one for configuration and one for each of the three core tables in the Lexeme database:
 
 * Lexeme
 * Inflection
 * Translation
 
 Records are stored in serialized JSON format, with heavily abbreviated property names for efficiency. The total capacity, including lexemes, inflections and translations, is calculated to at least 20&nbsp;000.
+
+## Configuration
+
+Configuration records are used to store data relating to application and user configuration. At present, there's only one example, the language configuration that is used for grammatical category buttons.
 
 ## Lexeme
 
