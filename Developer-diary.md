@@ -1,14 +1,22 @@
 ## 2016-02-28
 
-Today I finally nailed the issues regarding state persistence of selections and highlights in the application. Bugs were cropping up here and there, and they all related to a few globals, which I've now tamed and defined with precision. The problem of highlighing and "unhighlighting" words turned out to be quite complex, but I seem to have solved it now.
+Today I finally nailed the issues regarding state persistence of selections and highlights in the application. Bugs were cropping up here and there, and they all related to a few globals, which I've now tamed and defined with precision. The problem of highlighing and "unhighlighting" words turned out to be quite complex, but I seem to have solved it now. With this, the basic workflow of
+
+1. select word
+1. select lexical category
+1. fill in grammatical categories
+1. save
+1. repeat
+
+feels pretty stable, for the first time. Next up is finishing the _Add translation_ and _Add inflection_ features.
 
 ## 2016-02-27
 
-Today I felt tired and didn't manage to do much. I implemented the `saveLexeme()` method and prepared for the rest of the **Local Storage** mechanism. I added some more grammar data to the database and realized that MongoDB may be a better database for this application. But I'll stick to MySQL until 0.2.0 at least.
+Today I felt tired and didn't manage to do much. I implemented the `saveLexeme()` method and prepared for the rest of the local storage mechanism. I added some more grammar data to the database and realized that MongoDB may be a better database for this application. But I'll stick to MySQL until 0.2.0 at least.
 
 ## 2016-02-26
 
-I made some great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in **Local Storage**. This one task required substantial changes in the stored procedure, the REST API and the client-side code. But it had to be done sooner or later, and with this change, the application feels more production-ready. I also managed to close the old issue of designing the checkbox-type buttons. I'm still coming up with new issues that need to be included in the 0.1.0 release, however, so I'm still only around **70%** complete.
+I made some great progress today. I rewrote the code for loading the buttons again &ndash; this time caching the data necessary to load the buttons in local storage . This one task required substantial changes in the stored procedure, the REST API and the client-side code. But it had to be done sooner or later, and with this change, the application feels more production-ready. I also managed to close the old issue of designing the checkbox-type buttons. I'm still coming up with new issues that need to be included in the 0.1.0 release, however, so I'm still only around **70%** complete.
 
 ## 2016-02-24
 
@@ -17,7 +25,7 @@ Today was rather unproductive, and I may have introduced new bugs while I made s
 * I moved the `data-selected` attribute from the `fieldset` to the `button` element.
 * I discovered how to restore a text selection made by the user.
 * I improved color handling in the stylesheets.
-* I came up with the idea of caching the grammatical properties of a language in **Local Storage**.
+* I came up with the idea of caching the grammatical properties of a language in local storage.
 
 ## 2016-02-23
 
@@ -33,7 +41,7 @@ So I'm quite happy with today's progress. I will start implementing local storag
 
 ## 2016-02-22
 
-Again, I seem to be loosing ground... Today I added 8 new issues, all in the **0.1.0** release. I postponed the data storage research and spent this day trying to get the basic workflow going. And I'm definitely closer today than yesterday, even though I'm still finding bugs. I started working on the auto-hightlight feature (issue #52). It's challenging, but I hope it won't take too long. Apart from fixing bugs, auto-hightlight is the highest priority right now. After that, I'll go back to looking at alternatives for saving data.
+Again, I seem to be loosing ground... Today I added 8 new issues, all in the 0.1.0 release. I postponed the data storage research and spent this day trying to get the basic workflow going. And I'm definitely closer today than yesterday, even though I'm still finding bugs. I started working on the auto-hightlight feature (issue #52). It's challenging, but I hope it won't take too long. Apart from fixing bugs, auto-hightlight is the highest priority right now. After that, I'll go back to looking at alternatives for saving data.
 
 ## 2016-02-21
 
