@@ -4,6 +4,6 @@ This web application, currently under development under the name **Lexeme**, pre
 
 Lexeme recognizes that vocabulary is more important than grammar, so it's mainly a vocabulary building tool. The user translates the text by registering words and translations in a personal lexicon (similar to what linguists call a _mental lexicon_). Lexeme makes no judgement on how much of a given document  needs to be translated for "success". There is no measure of success other than the number of words in the user's lexicon. Documents are just raw material for building the lexicon, not levels in a game to complete.
 
-Grammar is also important of course. While using the application, the user also learns to recognize words in their different forms, and even to describe the forms in grammatical terms. Words are color coded as to their function, which helps the user see word order patterns.
+Grammar is also important of course. While using the application, the user also learns to recognize words in their different forms, and even to describe the forms in grammatical terms. Words are color coded as to their function, which helps the user discover word order patterns.
 
 The application will offer a rich visual feedback with tables and diagrams, and elements of gamification to make learning more fun. Documents can easily be swapped or imported from any source, as soon as the user desires to work on something new.
