@@ -1,6 +1,6 @@
 * [Introduction](Introduction)
 * [Release notes](Release-notes)
-* [Browser support](Browser-support)
+* [Developer diary](Developer-diary)
 * [Database specification](Database-specification)
 * [Local storage specification](Local-storage-specification)
-* [Developer diary](Developer-diary)
+* [Browser support](Browser-support)
