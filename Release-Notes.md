@@ -10,4 +10,4 @@ This first release is no more than a proof of concept. The killer feature &ndash
 
 ## Version 0.2.0 - Champollion
 
-The targets for this release are still being defined, but the focus will be on code modularization, documentation testing, and design. A few new features might be added too.
+The targets for this release are still being defined, but the focus will be on code modularization, documentation, testing, and design. A few new features might be added too.
