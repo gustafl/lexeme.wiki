@@ -1,6 +1,6 @@
 ## 2016-03-01
 
-The translation and inflection features have remained almost untouched since the beginning of the project. I had difficulty coming up with a good enough solutions for them. Over the last two days I completed the translation feature, and today came up with a design for the inflection feature that works well with the rest of the application. I've started implementing it, and will finish tomorrow hopefully. After that, I have the five remaining local storage methods to write.
+The translation and inflection features have remained almost untouched since the beginning of the project. It was difficult to come up with good enough designs. Over the last two days I completed the translation feature, and today came up with a design for the inflection feature that works well with the rest of the application. I've started implementing it, and will finish tomorrow hopefully. After that, I have the five remaining local storage methods to write.
 
 ## 2016-02-28
 
