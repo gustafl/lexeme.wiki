@@ -1,5 +1,3 @@
-This version should have all the basics in place. This includes:
-
 # Past releases
 
 There are no past releases.
