@@ -1,6 +1,6 @@
 ## 2016-03-03
 
-The crisis continues. Today I've been working on the auto-highlighter. The problem is so ridiculously complex that I've have nothing to show for all the time spent. The difficulty lies in traversing a tree while modifying it at the same time. I've looked for similar algorithms on the web, but haven't found any that match my needs. I hope there is a way to do it. No progress on the inflections today.
+The crisis continues. Today I've been working on the auto-highlighter. The problem is so ridiculously complex that I've have nothing to show for all the time spent. The difficulty lies in traversing a tree while modifying it at the same time. I've looked for similar algorithms on the web, but haven't found any that match my needs. I hope I'm not trying to solve an impossible problem.
 
 ## 2016-03-02
 
