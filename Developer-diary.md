@@ -8,7 +8,7 @@ The project is having a crisis. What seemed like a good solution for inflections
 
 The core question is whether to regard what I have chosen to call a _lexeme_ simply as a unique set of characters, regardless of meaning. If so, meaning would be dealt with only on the translation side. But I now believe this is insufficient, and could lead to unintuitive behaviour. I believe I need to let the lexeme carry its meaning -- which in practice means handling homographs and other such examples as _separate_ lexemes (which they are) rather than the same. Needless to say, this change have some fundamental implications to the application.
 
-There is still a nagging fear that there simply is no elegant solution to be found &ndash; that the best solution is not good enough. Not clear and simple enough. That would make me give up on this project, because simplicity for the user is a requirement.
+There is still a nagging fear that there simply is no elegant solution to be found &ndash; that the best solution is not good enough. Not clear and simple enough. That would make me give up on this project. Simplicity is a requirement.
 
 I currently have no new ideas on how to handle inflections. Instead, I spent today working on a information popup that will appear when you hover over a highlighted word. This popup may become part of the solution for inflections. I also made some preliminary work for the auto-highlighting code.
 
