@@ -1,3 +1,13 @@
+## 2016-03-02
+
+The project is having a crisis. What seemed like a good solution for inflections turned out to be too shallow. The problems that may arise with different word forms really overwhelmed me today. I could dumb it down to the point where I can finish the 0.1.0 relase within days, but I know I would have to throw out that solution later. No, I should keep looking for a solution that covers everything elegantly. There must be a way of separating the different meanings the same set of characters can have, while still providing a clear and simple GUI.
+
+The core question is whether to regard what I have chosen to call a _lexeme_ simply as a unique set of characters, regardless of meaning. If so, meaning would be dealt with only on the translation side. But I now believe this is insufficient, and could lead to unintuitive behaviour. I believe I need to let the lexeme carry its meaning -- which in practice means handling homographs and other such examples as _separate_ lexemes (which they are) rather than the same. Needless to say, this change have some fundamental implications to the application.
+
+There is still a nagging fear that there simply is no elegant solution to be found &ndash; that the best solution is not good enough. Not clear and simple enough. That would make me give up on this project, because simplicity for the user is a requirement.
+
+I currently have no new ideas on how to handle inflections. Instead, I spent today working on a information popup that will appear when you hover over a highlighted word. This popup may become part of the solution for inflections. I also made some preliminary work for the auto-highlighting code.
+
 ## 2016-03-01
 
 The translation and inflection features have remained almost untouched since the beginning of the project. Over the last two days I finally completed the translation feature, and today came up with a design for the inflection feature that works well with the rest of the application. I've started implementing it, and will finish tomorrow hopefully. After that, I have the five remaining local storage methods to write. After finding a few minor bugs (unnoticeable to the user) I'm back to **71%** completion.
