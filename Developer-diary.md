@@ -1,3 +1,7 @@
+## 2016-03-03
+
+The crisis continues. Today I've been working on the auto-highlighter. The problem is so ridiculously complex that I've have nothing to show for all the time spent. The difficulty lies in traversing a tree while modifying it at the same time. I've looked for similar algorithms on the web, but haven't found any that match my needs. I hope there is a way to do it. No progress on the inflections today.
+
 ## 2016-03-02
 
 The project is having a crisis. What seemed like a good solution for inflections turned out to be too shallow. The problems that may arise with different word forms really overwhelmed me today. I could dumb it down to the point where I can finish the 0.1.0 relase within days, but I know I would have to throw out that solution later. I should keep looking for a solution that covers everything elegantly. There must be a way of separating the different meanings the same set of characters can have, while still providing a clear and simple GUI.
