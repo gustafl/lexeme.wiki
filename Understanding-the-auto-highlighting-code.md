@@ -11,4 +11,25 @@ Implementing the auto-highlighter is a ridiculously complex task. Even though it
 
 * Wrap pattern A in element B, optionally with class C.
 
-A common use case is to wrap words in `<span>` elements, to highlight them in some way. By "words" we mean a string of letters delimited by non-letter characters (letters are defined by the `LETTER` constant, which currently holds all letters up to `U+00FF`). But the algoritm must also work to replace strings like `_Nova Scotia_` with `<i>Nova Scotia</i>`, so we talk about patterns rather than words below.
+A common use case is to wrap words in `<span>` elements, to highlight them in some way. By "words" we mean a string of letters delimited by non-letter characters (letters are defined by the `LETTER` constant, which currently holds all letters up to `U+00FF`).
+
+There is a possibility to use this code for the task of auto-preparing documents taken from Gutenberg or other sources that offer documents in plain text format, or plain text with minimal markup. However, in the version of this code under development, we are limiting ourselves to plain text search strings. This means we cannot support tasks such as replacing strings like `_Nova Scotia_` with `<i>Nova Scotia</i>`.
+
+
+## Basic requirements on every solution
+
+In every case
+
+We need to avoid duplicating elements. So, if we're wrapping pattern instances in <span> elements, we must look for existing `<span>` elements and skip them (including their contents). Likewise, if we're wrapping patterns in `<i>` elements, we must skip existing `<i>` elements.
+
+filter out span elements and their contents to avoid duplicating spans.
+
+## Attempt 1: Using NodeIterator
+
+We cannot use the NodeIterator due to the fact that `whatToShow` flags are applied before filters.
+
+## Attempt 2: Usine TreeWalker
+
+## Attempt 3: Using core DOM
+
+## Attempt 4: Using jQuery
