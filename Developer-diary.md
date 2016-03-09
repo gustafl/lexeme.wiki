@@ -1,6 +1,6 @@
 ## 2016-03-09
 
-Todays check-in features two proper JavaScript modules &ndash; one for the auto-highlighter (as planned), and one for the word-counting code.
+Todays check-in features two proper JavaScript modules &ndash; one for the auto-highlighter (as planned), and one for the word-counting code. I realized that I needed the latter to do the benchmarking for the first. And I need to get the Lexeme saving and loading to work, and then keep working on yesterdays list.
 
 ## 2016-03-08
 
