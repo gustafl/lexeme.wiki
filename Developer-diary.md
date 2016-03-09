@@ -1,3 +1,15 @@
+## 2016-03-08
+
+The pace has slowed down considerably during the last few days. I read up on the DOM Traveral API with `NodeIterator` and `TreeWalker`, and got one working solution for the auto-highlighter. Performance is no problem when highlighting the most common word (roughly 4-5% of all words) in a long text. But I need to make some tests where I highlight up to 100% of all words, because this will sometimes be the case when an accomplished user (with a large dictionary) loads a document.
+
+Today I have read up on testing client-side JavaScript using **QUnit**. I read the [intro](http://qunitjs.com/intro/) article, and watched the relevant PluralSight material. I also studied the _Module Pattern_ and _Revealing Module Pattern_, and hope to use the latter when adding the new highlighting functionality to the source. Both the testing and structuring work actually belongs to version 0.2.0, but the JavaScript is already approaching 1500 lines in one big source file, so it's getting out of hand. Next:
+
+* Add the highlighting code to the project &ndash; this time in a modularized form.
+* Write tests to the highlighting code.
+* Develop a benchmark where every word is highlighted in frequency (or fully random) order.
+* Write a set of unit tests to the highlighting code. 
+* Play around with highlighting code to see if it can be improved further.
+
 ## 2016-03-03
 
 The crisis continues. Today I've been working on the auto-highlighter. The problem is so ridiculously complex that I've have nothing to show for all the time spent. The difficulty lies in traversing a tree while modifying it at the same time. I've looked for similar algorithms on the web, but haven't found any that match my needs. I hope I'm not trying to solve an impossible problem.
