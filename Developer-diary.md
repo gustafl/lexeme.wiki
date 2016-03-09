@@ -5,9 +5,8 @@ The pace has slowed down considerably during the last few days. I read up on the
 Today I have read up on testing client-side JavaScript using **QUnit**. I read the [intro](http://qunitjs.com/intro/) article, and watched the relevant PluralSight material. I also studied the _Module Pattern_ and _Revealing Module Pattern_, and hope to use the latter when adding the new highlighting functionality to the source. Both the testing and structuring work actually belongs to version 0.2.0, but the JavaScript is now approaching 1500 lines in one big source file, so it's becoming a bit hard to manage already. Next:
 
 * Add the highlighting code to the project &ndash; this time in a modularized form.
-* Write tests to the highlighting code.
+* Write a set of unit tests to the highlighting code.
 * Develop a benchmark where every word is highlighted in frequency (or fully random) order.
-* Write a set of unit tests to the highlighting code. 
 * Play around with highlighting code to see if it can be improved further.
 
 ## 2016-03-03
