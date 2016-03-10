@@ -1,3 +1,7 @@
+## 2016-03-10
+
+Today I wrote my first unit tests for this project. First I planned to have one set of test files (`.html` + `.js`) for each source script file, but then decided to have everything in one set of test files to begin with. I also made changes to the folder structure, so there is now a `src` folder above the `client` and `server` folders. Side-by-side with the `src` folder is the `test` folder, which mirrors the first.
+
 ## 2016-03-09
 
 Today's check-in features two proper JavaScript modules &ndash; one for the auto-highlighter (as planned), and one for the word-counting code. I realized that I needed the latter to do the benchmarking for the first. I also need to get saving and loading lexemes to local storage to work correctly before making this important benchmark.
