@@ -20,7 +20,7 @@ How do lexemes relate to what we call words in everyday speech? The word _word_ 
 
 ### Sense
 
-The thing that tricked me into thinking that my lexeme concept must be free from meaning, was that it's really _hard_ to model meaning. If we would represent "an abstract unit of meaning" with a database table, which fields would we have and what would their potential values be? I have no idea. The meaning of a lexeme cannot be represented exactly in text, only approached using synonyms or some complex network of related words. Far too complex for what I had in mind for this project.
+The thing that tricked me into thinking that my lexeme concept must be free from meaning, was that it's really _hard_ to model meaning. How do you represent "an abstract unit of meaning" in a database table? Which fields would you use, and what would their potential values be? I have no idea. The meaning of a lexeme cannot be represented exactly in text, only approached using synonyms or some complex network of related words. Far too complex for what I had in mind for this project.
 
 But it turns out it doesn't have to be modelled. In cases where lexemes clash by sharing the same spelling, the lexemes only need to be _separated_ from each other by, say, a number. This is exactly how it works in a dictionary. Separating clashing lexemes (or any of their inflections) is obviously a task for the human user.
 
