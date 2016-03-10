@@ -1,6 +1,6 @@
 ## 2016-03-10
 
-Today I wrote my first unit tests for this project. First I planned to have one set of test files (`.html` + `.js`) for each source script file, but then decided to have everything in one set of test files to begin with. I also made changes to the folder structure, so there is now a `src` folder above the `client` and `server` folders. Side-by-side with the `src` folder is the `test` folder, which mirrors the first.
+Today I wrote my first unit tests for this project. First I planned to have one set of test files (`.html` + `.js`) for each source `.js` file, but then decided to have everything in one large set of test files to begin with. I'm not sure how many tests I can come up with. I also made changes to the folder structure, so there is now a `src` folder above the `client` and `server` folders. Side-by-side with the `src` folder is the `test` folder, which mirrors the first. This arrangement seem to be common among more established projects.
 
 ## 2016-03-09
 
