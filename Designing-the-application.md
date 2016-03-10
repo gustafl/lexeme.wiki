@@ -34,7 +34,9 @@ Armed with my improved understanding of lexemes, let's see if the current model 
 * `language`
 * `lexical_category`
 
-`language` and `lexical_category` are obvious parts of a lexeme. `spelling` and `pronounciation` on the other hand, may seem out of place here. They refer to the lemma. You could be purist about it and argue that they are not part of the lexeme. But I think they are close enough and separating them would not improve anything from a system point of view. Moreover, they are analogous to the `spelling` and `pronounciation` fields in the `inflection` table. Finally, the `id` field. Whereas I formerly believed in one spelling = one lexeme, I now accept that there may be multiple lexeme records with the same spelling, or the same pronounciation, or both. The `id` field is the basis for separating clashing lexemes. So, the current model for lexemes still holds, but we need to make sure all parts of the code can handle clashing lexemes in some useful way.
+`language` and `lexical_category` are obvious parts of a lexeme. `spelling` and `pronounciation` on the other hand, may seem out of place here. They refer to the lemma. You could be purist about it and argue that they are not part of the lexeme. But I think they are close enough and separating them would not improve anything from a system point of view. Moreover, they are analogous to the `spelling` and `pronounciation` fields in the `inflection` table.
+
+Finally, the `id` field. Whereas I formerly believed in one spelling = one lexeme, I now accept that there may be multiple lexeme records with the same spelling, or the same pronounciation, or both. The `id` field is the basis for separating clashing lexemes. So, the current model for lexemes still holds, but we need to make sure all parts of the code can handle clashing lexemes in some useful way.
 
 ## Compound
 
