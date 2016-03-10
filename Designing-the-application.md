@@ -8,9 +8,33 @@ This document aims to define the terms used within the project, and the reasonin
 
 During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart. My definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I introduced the concept of multi-word lexemes (also unheard of in linguistics).
 
-As design progressed, it became clear that I needed to revert back to the actual definition of a lexeme, which is a unit of meaning, coupled to a lexical category (part of speech). It's an abstract container for what we normally call a "word". It's abstract in the sense that it is _not_ a particular sequence of letters, but an atomic unit of meaning with many possible forms (inflections). Eat, ate, eaten, eating all belong to the same lexeme. Drink, drank and drunk belongs to another. However, the noun drink is a _separate_ lexeme from the verb drink &ndash; the lexical category is part of the definition of a lexeme.
+As design progressed, it became clear that I needed to revert back to the actual definition of a lexeme, which is an abstract unit of meaning, coupled to a lexical category (part of speech). It's abstract in the sense that it's _not_ a particular sequence of letters. Lexemes contain their inflections. Eat, ate, eaten, eating all belong to the same lexeme. Drink, drank and drunk belongs to another. But the noun drink is a _separate_ lexeme from the verb drink &ndash; the lexical category is part of the lexeme.
+
+### Lemma
 
 The set of lexemes in a language are sometimes said to be represented by the words in the dictionary. While correct, this definition may lead you to think that the dictionary spelling is what makes it a lexeme (which is not true). The standard form of words you find in a dictionary has its own term: _lemma_. A lemma is one of many concrete forms of the abstract lexeme.
+
+### Lexemes and words
+
+How do lexemes relate to what we call words in everyday speech? The word _word_ use to be reserved for inflections rather than lexemes. So a lexeme is not a word, but each of it inflections are. 
+
+### Sense
+
+The thing that tricked me into thinking that my lexeme concept must be free from meaning, was that it's really _hard_ to model meaning. If we would represent "an abstract unit of meaning" with a database table, which fields would we have and what would their potential values be? I have no idea. The meaning of a lexeme cannot be represented exactly in text, only approached using synonyms or some complex network of related words. Far too complex for what I had in mind for this project.
+
+But it turns out it doesn't have to be modelled. In cases where lexemes clash by sharing the same spelling, the lexemes only need to be _separated_ from each other by, say, a number. This is exactly how it works in a dictionary. Separating clashing lexemes (or any of their inflections) is obviously a task for the human user.
+
+### Modelling a lexeme
+
+Armed with my improved understanding of lexemes, let's see if the current model still holds:
+
+* `id`
+* `spelling`
+* `pronounciation`
+* `language`
+* `lexical_category`
+
+Language and lexical category are obvious parts of a lexeme. Spelling and pronounciation on the other hand, may seem out of place here. They refer to the lemma. You could be purist about it and say that they are not part of the lexeme, but I think they are close enough, and separating them would not improve anything from a system point of view. The `spelling` and `pronounciation` fields exist in the `inflection` table too. Finally, the `id` field. Whereas I formerly believed in one spelling &ndash; one lexeme, I now accept that there may be multiple lexeme records with the same spelling, or the same pronounciation, or both.
 
 ## Compound
 
@@ -23,4 +47,3 @@ I sometimes included spaces in my own lexeme concept, to allow for compound word
 ## Inflection
 
 ## Translation
-
