@@ -16,7 +16,7 @@ The set of lexemes in a language are sometimes said to be represented by the wor
 
 ### Lexemes and words
 
-How do lexemes relate to what we call words in everyday speech? The word _word_ use to be reserved for inflections rather than lexemes. So a lexeme is _not_ equal to a word, but each of it inflections are. 
+How do lexemes relate to what we call words in everyday speech? The word _word_ use to be reserved for inflections rather than lexemes. So a lexeme is _not_ equal to a word, but each of it inflections (including the lemma) are. 
 
 ### Sense
 
