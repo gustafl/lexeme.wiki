@@ -29,10 +29,10 @@ But it turns out it doesn't have to be modelled. In cases where lexemes clash by
 Armed with my improved understanding of lexemes, let's see if the current model still holds:
 
 * `id`
-* `spelling`
-* `pronounciation`
 * `language`
 * `lexical_category`
+* `spelling`
+* `pronounciation`
 
 `language` and `lexical_category` are obvious parts of a lexeme. `spelling` and `pronounciation` on the other hand, may seem out of place here. They refer to the lemma. You could be purist about it and argue that they are not part of the lexeme. But I think they are close enough and separating them would not improve anything from a system point of view. Moreover, they are analogous to the `spelling` and `pronounciation` fields in the `inflection` table.
 
