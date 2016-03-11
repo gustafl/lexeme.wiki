@@ -4,7 +4,7 @@ Lexeme is built to be language-agnostic, which means there's a huge set of gramm
 
 ## Lexeme
 
-During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multiword expressions_ (see below).
+During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below).
 
 As design progressed, it became clear that I needed to revert back to the actual definition of a lexeme, which is an abstract unit of meaning, coupled to a lexical category (part of speech). It's abstract in the sense that it's _not_ a particular sequence of letters, or a particular pronounciation. Lexemes contain their inflections. Eat, ate, eaten, eating all belong to the same lexeme. Drink, drank and drunk belongs to another. But the _noun_ drink is a separate lexeme from the _verb_ drink &ndash; the lexical category is part of the lexeme.
 
@@ -16,11 +16,13 @@ The set of lexemes in a language are sometimes said to be represented by the wor
 
 How do lexemes relate to what we call words in everyday speech? The word _word_ use to be reserved for inflections rather than lexemes. So a lexeme is _not_ equal to a word, but each of it inflections (including the lemma) are. 
 
-### Sense
+### Handling disambiguation
 
-The thing that tricked me into thinking that my lexeme concept must be free from meaning, was that it's really _hard_ to model meaning. How do you represent "an abstract unit of meaning" in a database table? Which fields would you use, and what would their potential values be? I have no idea. My idea is that the meaning of a lexeme cannot be represented exactly in text, only approached using synonyms or some complex network of related words. Far too complex for what I had in mind for this project.
+The thing that tricked me into thinking that my lexeme concept must be free from meaning, was that it's really _hard_ to model meaning. After all, how do you represent "an abstract unit of meaning" in a database table? Which fields would you use, and what would their potential values be? I have no idea. My idea is that the meaning of a lexeme cannot be represented exactly in text, only approached using synonyms or some complex network of related words &ndash; far too complex for what I had in mind for this project.
 
-But it turns out it doesn't have to be modelled. In cases where lexemes clash by sharing the same spelling, the lexemes only need to be separated from each other by, say, a number, where each number represents one _sense_ of the lexeme. This is exactly how it works in a dictionary. Separating clashing lexemes (or any of their inflections) is obviously a task for the human user.
+But it turns out it doesn't have to be modelled. In cases where disambiguity arise from lexemes sharing the same spelling, the lexemes simply need to be separated from each other by, say, a number, where each number represents one _sense_ of the lexeme. This is exactly how it works in a dictionary.
+
+There are two major difficulties to the field of natural language processing (NLP). Handling disambiguation is one, and I'm not even going to attempt to tackle this problem; separating disambigious lexemes will remain a task for the human user in this application. In fact, it could be counter-productive to resolve disambiguations automatically. This is a language learning application, and separating disambigious words is part of the process of learning a language.
 
 ### Modelling a lexeme
 
@@ -36,13 +38,17 @@ Armed with my improved understanding of lexemes, let's see if the current model 
 
 Finally, the `id` field. Whereas I formerly believed in one spelling = one lexeme, I now accept that there may be multiple lexeme records with the same spelling, or the same pronounciation, or both. The `id` field is the basis for separating clashing lexemes. So, the current model for lexemes still holds, but we need to make sure all parts of the code can handle clashing lexemes in some useful way.
 
-## Compound
+## Multiword expression
 
 Another issue with lexemes are that they are single words, with no spaces or hyphens. Many words, especially in English, are so called _compounds_ &ndash; two or more words that gets their meaning together. Most of the time, you can infer the meaning of the compound from its parts, but not always. Compounds are a real difficulty 
 
 I sometimes included spaces in my own lexeme concept, to allow for compound words or expressions.
 
-## Multiword expression
+### Simplex words
+
+A word that has no affixes and is not part of a compound; a simple word.
+
+### Compounds
 
 ## Inflection
 
