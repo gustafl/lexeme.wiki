@@ -52,7 +52,9 @@ From Lexeme's point of view, the difference between compounds and other lexemes 
 
 The lexical category of compounds and their bases may vary. For instance, in _sunrise_, there's a noun and a verb together making a noun.
 
-Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes. ![Alert](http://gustaf.us/images/small_icons/alert.png) This tells us that Lexeme needs to allow registering alternative forms of a word.
+Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes.
+
+![Alert](http://gustaf.us/images/small_icons/alert.png) This tells us that Lexeme needs to allow registering _alternative forms_ of a word.
 
 or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
