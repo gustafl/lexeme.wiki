@@ -42,7 +42,15 @@ In the future, we may want to add a `derived_from` field to the lexeme table, to
 
 ## Compounds
 
-Compounds are words with more than one _stem_. Compounding is the process of word formation that creates _compound lexemes_. compounding occurs when two or more words are joined to make one longer word. The meaning of the compound may be similar to or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
+Compounds are words made up of multiple words. The meaning of a compound may be close to the sum of its parts, like when you join the words 'language' and 'teacher' into 'language teacher'. Despite the space, language teacher must be regarded as a single word, or compound, because it takes on a new meaning when its bases are combined.
+
+
+
+or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
+
+From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. Windmill does not, but language teacher does.
+
+Combinations like 'language teacher' are not compounds. What makes it a compund is the lack of a space (or hyphen).
 
 It's important to note
 
@@ -59,7 +67,14 @@ I sometimes included spaces in my own lexeme concept, to allow for compound word
 
 ## Multi-word expressions
 
-A second major difficulty with natual language processing (apart from disambiguity) is so called _multi-word expressions_ (MWEs). By some estimates, more than half of all English lexemes in are MWEs. 
+A second difficulty with natual language processing (apart from disambiguity) is so called _multi-word expressions_ (MWEs). By some estimates, more than half of all English lexemes in are MWEs, so we cannot simply ignore them. Lexeme must have some way of registering 'words with spaces' or expressions.
+
+I currently see two potential problems with handling MWEs in Lexeme. The smaller of the two is
+
+
+there could (hypotetically) be instances where one MWE partly overlaps another.
+
+it could easily get extremely complex if we allowed highlights to overlap. In practice, this would almost never happen, and we could probably solve it simply by not letting highlights overlap (like today).
 
 ## Inflection
 
