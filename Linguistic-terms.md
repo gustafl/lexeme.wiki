@@ -42,13 +42,22 @@ In the future, we may want to add a `derived_from` field to the lexeme table, to
 
 ## Compounds
 
-Compounds are words made up of multiple words. The meaning of a compound may be close to the sum of its parts, like when you join the words 'language' and 'teacher' into 'language teacher'. Despite the space, language teacher must be regarded as a single word, or compound, because it takes on a new meaning when its bases are combined.
+One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ or simply _compound_. The meaning of a compound can usually be understood from the sum of its parts, but as with all words, the meaning of compounds can drift from the original. From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. There are three forms of compounds:
+
+* single words, such as _textbook_ or _sunrise_
+* hyphenated words, such as _spin-off_ or _bull's-eye_ (note the non-letter character _'_)
+* words with spaces, such as _language teacher_ or _member state_.
+
+The lexical category of the compounded words and the resulting compounds may vary. For instance, in 'sunrise', there's a noun and a verb making a noun. In 'brown-skinned', there's an adjective and a
+
+Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes. This fact tells us that Lexeme needs to allow registering _alternative forms_ of a word.
+
 
 
 
 or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
-From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. Windmill does not, but language teacher does.
+
 
 Combinations like 'language teacher' are not compounds. What makes it a compund is the lack of a space (or hyphen).
 
@@ -65,6 +74,22 @@ Another issue with lexemes are that they are single words, with no spaces or hyp
 
 I sometimes included spaces in my own lexeme concept, to allow for compound words or expressions.
 
+
+### Compound complexity
+
+Sometimes, compound words are compounded with other words.
+
+
+
+
+### Implementing compounds
+
+One important question is whether we should regard compounds as lexemes too. Some say we should.
+
+From the above, we learn the following:
+
+* Lexemes may have spaces or hyphens in them. 
+
 ## Multi-word expressions
 
 A second difficulty with natual language processing (apart from disambiguity) is so called _multi-word expressions_ (MWEs). By some estimates, more than half of all English lexemes in are MWEs, so we cannot simply ignore them. Lexeme must have some way of registering 'words with spaces' or expressions.
@@ -76,6 +101,10 @@ there could (hypotetically) be instances where one MWE partly overlaps another.
 
 it could easily get extremely complex if we allowed highlights to overlap. In practice, this would almost never happen, and we could probably solve it simply by not letting highlights overlap (like today).
 
+### Phrasal verbs
+
+
+
 ## Inflection
 
 ## Translation
@@ -83,4 +112,3 @@ it could easily get extremely complex if we allowed highlights to overlap. In pr
 Translations bring no particular difficulty to the application. One idea I've had from the start is that only lexemes are translated, not inflections. Maybe there _are_ instances when you want to translate an inflection, but I cannot think of any, and I figure they are at least far in between. It's better to strive for simplicity and efficiancy when registering words.
 
 ### Modelling translations
-
