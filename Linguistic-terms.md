@@ -42,18 +42,17 @@ In the future, we may want to add a `derived_from` field to the lexeme table, to
 
 ## Compounds
 
-One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ (which is itself a compound word) or simply _compound_. The meaning of a compound can usually be understood from the sum of its parts, but not always. For instance, a compound such as _blackmail_ is not easily understood from the words _black_ and _mail_. From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. So, we have three forms of compounds:
+One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ or simply _compound_. The constituent words of a compound are called _bases_. The meaning of a compound can usually be understood from the sum of its parts, but there are many exceptions. For instance, a compound such as _blackmail_ is not easily understood from the words _black_ and _mail_.
+
+From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. So, we have three forms of compounds:
 
 * single words, such as _textbook_ or _sunrise_
 * hyphenated words, such as _spin-off_ or _bull's-eye_ (note the non-letter character _'_)
 * words with spaces, such as _language teacher_ or _member state_.
 
-The lexical category of compounds and their constituent parts may vary. For instance, in _sunrise_, there's a noun and a verb together making a noun.
+The lexical category of compounds and their bases may vary. For instance, in _sunrise_, there's a noun and a verb together making a noun.
 
-Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes. This fact tells us that Lexeme needs to allow registering _alternative forms_ of a word.
-
-
-
+Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes. ![Alert](http://gustaf.us/images/small_icons/alert.png) This tells us that Lexeme needs to allow registering alternative forms of a word.
 
 or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
@@ -77,14 +76,26 @@ I sometimes included spaces in my own lexeme concept, to allow for compound word
 
 ### Compound complexity
 
-Sometimes, compound words are compounded with other words.
+Sometimes, compound words are themselves compounded with other words. The result is called a _complex compound_. 
 
 
 
 
 ### Implementing compounds
 
+With all the difficulties surrounding compound words, it's tempting to just ignore them. We could let Lexeme deal with single words only, with no spaces or hyphens or other non-letter characters in them. Just signal an error whenever the user makes a selection with a non-letter character in. This would certainly simplify the implementation, but it would also make Lexeme much less useful. By some estimates, compound words make up nearly half of all words in a dictionary, so I don't think we can just ignore them.
+
+Assuming we support compounds, how shall we store them? Shall they be stored along with other lexemes, or as a separate compound class of objects? The sources I've come accross are confused as to whether compounds are lexemes. My general impression is that compounds are made up of lexemes, but are not lexemes themselves.
+
+In languages such as English, most of those compounds will have spaces or hyphens in them.
+
+Should a user registering a compound be required to fill in the constituent lexemes? Will the application ever need to know which lexemes a compound is made up of? I think so. It would certainly be interesting to see the constituent lexemes when you click on a highlighted compound (maybe even present them as links to the lexemes).
+
+
 One important question is whether we should regard compounds as lexemes too. Some say we should.
+We don't need to handle complex compounds differently from other compounds. They are simply words with even more spaces and hyphens in them.
+The case of single-word compunds is easy: just treat them as other lexemes. 
+
 
 From the above, we learn the following:
 
@@ -94,8 +105,15 @@ From the above, we learn the following:
 
 A second difficulty with natual language processing (apart from disambiguity) is so called _multi-word expressions_ (MWEs). By some estimates, more than half of all English lexemes in are MWEs, so we cannot simply ignore them. Lexeme must have some way of registering 'words with spaces' or expressions.
 
+From Lexem's point of view, MWEs and compunds are indistiguishable from each other. They are both translatable units of meaning with one or more spaces and hyphens in them.
+
+
+"idiosyncratic interpretations that cross word boundaries (or spaces)"
+
 I currently see two potential problems with handling MWEs in Lexeme. The smaller of the two is
 
+
+This leads me to believe that we need to handle three different containers of meaning within Lexeme: lexemes, compounds and phrases.
 
 there could (hypotetically) be instances where one MWE partly overlaps another.
 
