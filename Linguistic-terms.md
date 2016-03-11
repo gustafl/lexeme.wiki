@@ -42,19 +42,17 @@ In the future, we may want to add a `derived_from` field to the lexeme table, to
 
 ## Compounds
 
-One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ or simply _compound_. The constituent words of a compound are called _bases_. The meaning of a compound can usually be understood from the sum of its parts, but there are many exceptions. For instance, a compound such as _blackmail_ is not easily understood from the words _black_ and _mail_.
+One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ or simply _compound_. The constituent words of a compound are called _bases_. The meaning of a compound can usually be understood from the sum of its parts, but not always.
 
-From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. So, we have three forms of compounds:
+From Lexeme's point of view, the difference between compounds and other lexemes is that compounds _may_ have spaces or hyphens in them. So, we have three forms of compounds:
 
 * single words, such as _textbook_ or _sunrise_
-* hyphenated words, such as _spin-off_ or _bull's-eye_ (note the non-letter character _'_)
+* hyphenated words, such as _spin-off_, _e-mail_, or _bull's-eye_ (note the non-letter character _'_)
 * words with spaces, such as _language teacher_ or _member state_.
 
-The lexical category of compounds and their bases may vary. For instance, in _sunrise_, there's a noun and a verb together making a noun.
+Through time, words with spaces often become hyphenated words, and then single words. It's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes.
 
-Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes.
-
-![Alert](http://gustaf.us/images/small_icons/alert.png) **This tells us that Lexeme needs to allow registering _alternative forms_ of a word.**
+![Alert](http://gustaf.us/images/small_icons/alert.png) **This tells us that Lexeme needs to allow registering alternative spellings (or pronounciations) of a word. When words are auto-highlighted upon loading a document, alternative spellings must be taken into account. We probably need to alternatives forms for inflections too. And perhaps alternative forms for compounds and expressions, if we choose to store them separately (see below).**
 
 or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
