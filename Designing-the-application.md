@@ -2,7 +2,7 @@ This project started with a simple vision: to be able to copy any text into a pr
 
 Lexeme is built to be language-agnostic, which means there's a huge set of grammar rules, variations and exceptions that could potentially be candidates for implementation. It has been important to find a sweet spot, to focus on broad strokes rather than details, on commonalities rather than specifics of individual languages. This document aims to define the terms used within the project, and the reasoning behind them. We'll start with the most important term, which has given name to the project.
 
-## Lexeme
+## Lexemes
 
 During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below).
 
@@ -22,7 +22,7 @@ The thing that tricked me into thinking that my lexeme concept must be free from
 
 But it turns out it doesn't have to be modelled. In cases where disambiguity arise from lexemes sharing the same spelling, the lexemes simply need to be separated from each other by, say, a number, where each number represents one _sense_ of the lexeme. This is exactly how it works in a dictionary.
 
-There are two major difficulties to the field of natural language processing (NLP). Handling disambiguation is one, and I'm not even going to attempt to tackle this problem; separating disambigious lexemes will remain a task for the human user in this application. In fact, it could be counter-productive to resolve disambiguations automatically. This is a language learning application, and separating disambigious words is part of the process of learning a language.
+Handling disambiguation is one of the major difficulties to the field of natural language processing. I'm not even going to attempt to tackle this problem; separating disambigious lexemes will remain a task for the human user. It may even be counter-productive to resolve disambiguities automatically. This is a language learning application, and separating disambigious words is part of the process of learning languages.
 
 ### Modelling a lexeme
 
@@ -38,17 +38,26 @@ Armed with my improved understanding of lexemes, let's see if the current model 
 
 Finally, the `id` field. Whereas I formerly believed in one spelling = one lexeme, I now accept that there may be multiple lexeme records with the same spelling, or the same pronounciation, or both. The `id` field is the basis for separating clashing lexemes. So, the current model for lexemes still holds, but we need to make sure all parts of the code can handle clashing lexemes in some useful way.
 
-## Multiword expression
+In the future, we may want to add a `derived_from` field to the lexeme table, to identify derivational relationships between lexemes. In SQL terms, this would be a foreign key pointing back to the `id` field of the same table.
+
+## Compounds
+
+Compounds are words with more than one _stem_. Compounding is the process of word formation that creates _compound lexemes_. compounding occurs when two or more words are joined to make one longer word. The meaning of the compound may be similar to or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
+
+As far as I can tell, compounded lexemes seem to offer no particular challenges.
+
+Take the word "sunrise" for example, which is a compound of the noun "sun" and the verb "rise". 
+
+
+
 
 Another issue with lexemes are that they are single words, with no spaces or hyphens. Many words, especially in English, are so called _compounds_ &ndash; two or more words that gets their meaning together. Most of the time, you can infer the meaning of the compound from its parts, but not always. Compounds are a real difficulty 
 
 I sometimes included spaces in my own lexeme concept, to allow for compound words or expressions.
 
-### Simplex words
+## Multi-word expressions
 
-A word that has no affixes and is not part of a compound; a simple word.
-
-### Compounds
+A second major difficulty with natual language processing (apart from disambiguity) is so called _multi-word expressions_ (MWEs). By some estimates, more than half of all English lexemes in are MWEs. 
 
 ## Inflection
 
