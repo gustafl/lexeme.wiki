@@ -4,7 +4,7 @@ Lexeme is built to be language-agnostic, which means there's a huge set of gramm
 
 ## Lexemes
 
-During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below).
+During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below), but this seem to be wrong. My current understanding is that a lexeme cannot contain spaces or hyphens.
 
 As design progressed, it became clear that I needed to revert back to the actual definition of a lexeme, which is an abstract unit of meaning, coupled to a lexical category (part of speech). It's abstract in the sense that it's _not_ a particular sequence of letters, or a particular pronounciation. Lexemes contain their inflections. Eat, ate, eaten, eating all belong to the same lexeme. Drink, drank and drunk belongs to another. But the _noun_ drink is a separate lexeme from the _verb_ drink &ndash; the lexical category is part of the lexeme.
 
@@ -44,7 +44,9 @@ In the future, we may want to add a `derived_from` field to the lexeme table, to
 
 Compounds are words with more than one _stem_. Compounding is the process of word formation that creates _compound lexemes_. compounding occurs when two or more words are joined to make one longer word. The meaning of the compound may be similar to or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
-As far as I can tell, compounded lexemes seem to offer no particular challenges.
+It's important to note
+
+As far as I can tell, compounded lexemes seem to offer no particular challenges. In general, the impression is that Lexeme doesn't need to concern itself with morphology. It deals with the grammatical level only.
 
 Take the word "sunrise" for example, which is a compound of the noun "sun" and the verb "rise". 
 
