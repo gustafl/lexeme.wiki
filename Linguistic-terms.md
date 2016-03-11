@@ -42,13 +42,13 @@ In the future, we may want to add a `derived_from` field to the lexeme table, to
 
 ## Compounds
 
-One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ or simply _compound_. The meaning of a compound can usually be understood from the sum of its parts, but as with all words, the meaning of compounds can drift from the original. From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. There are three forms of compounds:
+One of the most common ways to make new words in a language is to put two (or sometimes more) words together. This is called _compounding_, and the result is a _compound word_ (which is itself a compound word) or simply _compound_. The meaning of a compound can usually be understood from the sum of its parts, but not always. For instance, a compound such as _blackmail_ is not easily understood from the words _black_ and _mail_. From Lexeme's point of view, the difference between compounds and other lexemes is that compounds may have spaces or hyphens in them. So, we have three forms of compounds:
 
 * single words, such as _textbook_ or _sunrise_
 * hyphenated words, such as _spin-off_ or _bull's-eye_ (note the non-letter character _'_)
 * words with spaces, such as _language teacher_ or _member state_.
 
-The lexical category of the compounded words and the resulting compounds may vary. For instance, in 'sunrise', there's a noun and a verb making a noun. In 'brown-skinned', there's an adjective and a
+The lexical category of compounds and their constituent parts may vary. For instance, in _sunrise_, there's a noun and a verb together making a noun.
 
 Through time, words with spaces often become hyphenated words, and then single words. One difficulty is that it's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes. This fact tells us that Lexeme needs to allow registering _alternative forms_ of a word.
 
