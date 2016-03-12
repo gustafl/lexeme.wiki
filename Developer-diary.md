@@ -1,3 +1,7 @@
+## 2016-03-11
+
+For the last two nights, I have made some progress on the over design. I've started on a document where I bring up some relevant linguistic terms and how they are (or will be) implemented in Lexeme. I also added the notion of alternative spellings and pronounciations, which prompted a big change in the core of the data model. There are five new tables in the model (not yet implemented or described in the database specification). My thinking on how to handle disambiguous words has progressed too. I'm currently back to **61%** completion for the 0.1.0 release.
+
 ## 2016-03-10
 
 Today I wrote my first unit tests for this project. First I planned to have one set of test files (`.html` + `.js`) for each source `.js` file, but then decided to have everything in one large set of test files to begin with. I'm not sure how many tests I can come up with. I also made changes to the folder structure, so there is now a `src` folder above the `client` and `server` folders. Side-by-side with the `src` folder is the `test` folder, which mirrors the first. This arrangement seem to be common among more established projects.
