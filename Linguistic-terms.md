@@ -34,8 +34,10 @@ Armed with my improved understanding of lexemes, let's see if the current model 
 * `spelling`
 * `pronounciation`
 
-`language` and `lexical_category` are indeed parts of a lexeme. `spelling` and `pronounciation` on the other hand, may seem out of place here. They refer to the lemma. You could be purist about it and argue that they are not part of the lexeme. But I think they are close enough and separating them would not improve anything from a system point of view. Moreover, they are analogous to the `spelling` and `pronounciation` fields in the `inflection` table.
+`language` and `lexical_category` are indeed parts of a lexeme. `spelling` and `pronounciation` on the other hand, are seem out of place here. They refer to the lemma. You could be purist about it and argue that they are not part of the lexeme. But I think they are close enough and separating them would not improve anything from a system point of view. Moreover, they are analogous to the `spelling` and `pronounciation` fields in the `inflection` table.
 
+![Alert](http://gustaf.us/images/small_icons/warning.png) **My thinking on this has changed. I now believe that we should move `spelling` and `pronounciation` out of the `lexeme` table. This is described in issue** [#114](https://github.com/gustafl/lexeme/issues/114).
+ 
 Finally, the `id` field. Whereas I formerly believed in one spelling = one lexeme, I now accept that there may be multiple lexeme records with the same spelling, or the same pronounciation, or both. The `id` field is the basis for separating clashing lexemes. So, the current model for lexemes still holds, but we need to make sure all parts of the code can handle clashing lexemes in some useful way.
 
 In the future, we may want to add a `derived_from` field to the lexeme table, to identify derivational relationships between lexemes. In SQL terms, this would be a foreign key pointing back to the `id` field of the same table.
@@ -52,7 +54,7 @@ From Lexeme's point of view, the difference between compounds and other lexemes 
 
 Through time, words with spaces often become hyphenated words, and then single words. It's not always clear in which step of this process a compound is, or in practice, which words need spaces or hyphens. Even dictionaries disagree on this sometimes.
 
-![Alert](http://gustaf.us/images/small_icons/alert.png) **This tells us that Lexeme needs to allow registering alternative spellings (or pronounciations) of a word. When words are auto-highlighted upon loading a document, alternative spellings must be taken into account. We probably need to alternatives forms for inflections too. And perhaps alternative forms for compounds and expressions, if we choose to store them separately (see below).**
+![Alert](http://gustaf.us/images/small_icons/alert.png) **This tells us that Lexeme needs to allow registering alternative spellings (or pronounciations) to a word. When words are auto-highlighted upon loading a document, alternative spellings must be taken into account. Inflections can probably have alternative forms too. And perhaps there are alternative forms to compounds and expressions, if we choose to store them separately (see below).**
 
 or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
