@@ -1,6 +1,6 @@
 ## 2016-03-11
 
-For the last two nights, I have made good progress on the overall design. I started on a [document](https://github.com/gustafl/lexeme/wiki/Linguistic-terms) where I bring up some relevant linguistic terms and how they are (or will be) implemented in Lexeme. I also added the notion of [alternative spellings and pronounciations](https://github.com/gustafl/lexeme/issues/114), which prompted a big change in the core of the data model. I've designed five new tables for the model (not yet implemented or described in the database specification). And most importantly, my thinking on how to handle disambiguous words has progressed to the point where I think I got a solution worthy of implementing. I'm currently back to **61%** completion for the 0.1.0 release.
+For the last two nights, I have made good progress on the overall design. I started on a [document](https://github.com/gustafl/lexeme/wiki/Linguistic-terms) where I bring up some relevant linguistic terms and how they are (or will be) implemented in Lexeme. I also added the notion of [alternative spellings and pronounciations](https://github.com/gustafl/lexeme/issues/114), which prompted a big change in the core of the data model. I've designed five new tables for the model (not yet implemented or described in the database specification). And most importantly, my thinking on how to handle disambiguous words has progressed to the point where I think I got a workable solution. I'm currently back to **61%** completion for the 0.1.0 release.
 
 ## 2016-03-10
 
