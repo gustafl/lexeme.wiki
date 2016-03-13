@@ -132,3 +132,7 @@ it could easily get extremely complex if we allowed highlights to overlap. In pr
 Translations bring no particular difficulty to the application. One idea I've had from the start is that only lexemes are translated, not inflections. Maybe there _are_ instances when you want to translate an inflection, but I cannot think of any, and I figure they are at least far in between. It's better to strive for simplicity and efficiancy when registering words.
 
 ### Modelling translations
+
+## Noun phrases
+
+## Postposition
