@@ -1,3 +1,5 @@
+![Alert](http://gustaf.us/images/small_icons/warning.png) **This document is a work in progress.**
+
 This project started with a simple vision: to be able to copy any text into a program, translate it systematically, see words light up as they are translated, describe inflections grammatically, and get some help in remembering the words. From this basic set of features, some elements followed easily, while others have demanded more consideration. The demarcations, what to include and what to leave out, have shifted during the early stages of development.
 
 Lexeme is built to be language-agnostic, which means there's a huge set of grammar rules, variations and exceptions that could potentially be candidates for implementation. It has been important to find a sweet spot, to focus on broad strokes rather than details, on commonalities rather than specifics of individual languages. This document aims to define the terms used within the project, and the reasoning behind them.
