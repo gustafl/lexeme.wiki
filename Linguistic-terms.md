@@ -136,3 +136,7 @@ Translations bring no particular difficulty to the application. One idea I've ha
 ## Noun phrases
 
 ## Postposition
+
+## Grammatical feature
+
+This term is used in _Language Files_ in the same sense I have used _grammatical category_. Grammatical feature is a better term I think, and it further separates the term from lexical category.
