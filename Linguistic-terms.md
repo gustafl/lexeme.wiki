@@ -2,7 +2,7 @@ This project started with a simple vision: to be able to copy any text into a pr
 
 Lexeme is built to be language-agnostic, which means there's a huge set of grammar rules, variations and exceptions that could potentially be candidates for implementation. It has been important to find a sweet spot, to focus on broad strokes rather than details, on commonalities rather than specifics of individual languages. This document aims to define the terms used within the project, and the reasoning behind them.
 
-## Areas of relevance
+## Areas of study
 
 The following areas of study are relevant to the project:
 
