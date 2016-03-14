@@ -1,3 +1,7 @@
+## 2016-03-13
+
+Still no new code. I spent the day reading up on syntax, and will finish this topic tomorrow. I've realized I need more linguistic grounding to cover all bases, so I've turned to an excellent linguistics textbook I bought last year (Language Files). I'll finish the syntax chapter tomorrow. I should probably read the morphology and semantics chapters too.
+
 ## 2016-03-11
 
 For the last two nights, I have made good progress on the overall design. I started on a [document](https://github.com/gustafl/lexeme/wiki/Linguistic-terms) where I bring up some relevant linguistic terms and how they are (or will be) implemented in Lexeme. I also added the notion of [alternative spellings and pronounciations](https://github.com/gustafl/lexeme/issues/114), which prompted a big change in the core of the data model. I've designed five new tables for the model (not yet implemented or described in the database specification). And most importantly, my thinking on how to handle disambiguous words has progressed to the point where I think I got a workable solution.
