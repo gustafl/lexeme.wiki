@@ -1,6 +1,6 @@
 ## 2016-03-13
 
-Still no new code. I spent the day reading up on syntax. Will finish tomorrow. I've realized I need more linguistic grounding to cover all bases, so I've turned to an excellent linguistics textbook I bought last year (_Language Files_). I'll finish the syntax chapter tomorrow. I should probably read the morphology and semantics chapters too.
+Still no new code. I spent the day reading up on _syntax_. Will finish tomorrow. I've realized I need more linguistic grounding to cover all bases, so I've turned to an excellent linguistics textbook I bought last year (_Language Files_). I'll finish the syntax chapter tomorrow. I should probably read the morphology and semantics chapters too.
 
 ## 2016-03-11
 
