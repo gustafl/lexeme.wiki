@@ -1,3 +1,5 @@
+![Alert](http://gustaf.us/images/small_icons/warning.png) **This document is a work in progress.**
+
 The auto-highlighting feature is used in two instances:
 
 * when pressing _Save_ after adding a new lexeme or inflection
