@@ -2,7 +2,7 @@
 
 This project started with a simple vision: to be able to copy any text into a program, translate it systematically, see words light up as they are translated, describe inflections grammatically, and get some help in remembering the words. From this basic set of features, some elements followed easily, while others have demanded more consideration. The demarcations, what to include and what to leave out, have shifted during the early stages of development.
 
-Lexeme is built to be language-agnostic, which means there's a huge set of grammar rules, variations and exceptions that could potentially be candidates for implementation. It has been important to find a sweet spot, to focus on broad strokes rather than details, on commonalities rather than specifics of individual languages. This document aims to define the terms used within the project, and the reasoning behind them.
+Lexeme is built to be language-agnostic, which means there's a huge set of grammar rules, variations and exceptions that could potentially be candidates for implementation. It has been important to find some middle ground, and to focus on commonalities rather than specifics of individual languages.
 
 ## Areas of study
 
@@ -14,11 +14,15 @@ The following areas of study seem most relevant to the project:
 * Semantics
 * Lexicogaphy
 
-The idea behind this document is to go through each of these areas of study and decide which terms are useful and relevant to Lexeme and which are not. Morphology and lexicography seem to be the most relevant topics, while phonology and syntax are the least relevant.
+This document aims to define the terms used within the project, and the reasoning behind them. I'll go through each of areas of study and decide which terms are useful and relevant to the project and which are not.
 
 ## Phonology
 
 ![Alert](http://gustaf.us/images/small_icons/warning.png) **In progress.**
+
+Lexeme is mainly a tool targeted at developing reading skills, rather than listening skills. But it would be incomplete if we didn't offer a way to indicate how words are pronounced. Therefore, we have a `pronounciation` field in the database for each word, where the user may fill in an phonetic transcription. This is optional, for obvious reasons. However, if the user fills in the phonetic form, the field may be used to distinguish homographs.
+
+In the future, there may be some integration with speech synthesis, so that you can also hear the words.
 
 ## Morphology
 
