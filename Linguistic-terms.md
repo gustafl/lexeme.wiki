@@ -36,11 +36,11 @@ Finally, we need a common term to mean "an instance of a lexeme, inflection or c
 
 ### Token
 
-Word tokens are relevant only in the sense that tokens with identical spelling and pronounciation are grouped under the same lexeme (or same set of disambigious lexemes). Words are highlighted in 
+Word tokens are relevant only in the 
 
 ### Word type
 
-
+I came accross this term in (_Introducing Morphology_, 2010). The term is used in one example to group instances of words with the same spelling. Identical pronounciation and meaning is probably implied. In Lexeme, words with identical spelling and pronounciation are grouped under the same lexeme (or same set of disambigious lexemes). Word types are relevant to the word counting (statistics) and auto-highlighting parts of Lexeme.
 
 ## Lexeme
 
