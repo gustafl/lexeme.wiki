@@ -6,7 +6,7 @@ Lexeme is built to be language-agnostic, which means there's a huge set of gramm
 
 ## Areas of study
 
-The following areas of study are relevant to the project:
+The following areas of study seem most relevant to the project:
 
 * Phonology
 * Morphology
@@ -14,7 +14,25 @@ The following areas of study are relevant to the project:
 * Semantics
 * Lexicogaphy
 
-## Lexemes
+The idea behind this document is to go through each of these areas of study and decide which terms are useful and relevant to Lexeme and which are not. Morphology and lexicography seem to be the most relevant topics, while phonology and syntax are the least relevant.
+
+## Phonology
+
+![Alert](http://gustaf.us/images/small_icons/warning.png) **In progress.**
+
+## Morphology
+
+Morphology seem to be the area of study most relevant to Lexeme.
+
+### Word
+
+Calling words _words_ rather than _lexemes_ would appeal to a bigger audience. The price is loss of precision. And even if we use the word word, I believe it has to be used strictly in the meaning of lexeme rather than word type or some mix of both. And for the languages buffs, we still need to make clear that we actually mean lexeme when we say word. Therefore, I'm leaning towards calling words lexemes, and to educate those who need on the distinctions.
+
+### Token
+
+### Word type
+
+## Lexeme
 
 During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my quasi-definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below), but this seem to be wrong too. My current understanding is that a lexeme cannot contain spaces or hyphens.
 
