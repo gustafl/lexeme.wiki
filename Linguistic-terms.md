@@ -28,7 +28,7 @@ Morphology appears to be the area of study most relevant to Lexeme.
 
 ### Word
 
-It's tempting to use the term _word_ rather than the more precise term _lexeme_, for the basic unit of learning. But there are several problems with this. First, the loss of precision. What does it mean to say you have added a thousand words to your mental dictionary? The difference may be great in terms of lexemes, depending on the type of language you learn (in agglutinative languages, your lexeme count would be much lower than in analytic languages).
+It's tempting to use the term _word_ rather than the more precise term _lexeme_ for the basic unit of learning. But there are several problems with this. First, the loss of precision. What does it mean to say you have added a thousand words to your mental dictionary? The difference may be great in terms of lexemes, depending on the type of language you learn (in agglutinative languages, your lexeme count would be much lower than in analytic languages).
 
 One of the core ideas behind Lexeme is that the basic unit of learning is the combination of lemma + inflections, or in the case of compounds, lemma + bases. So even if we use _word_, it has to be used strictly in the meaning of lexeme. And for the languages buffs, we'd still need to make clear that we actually mean lexeme when we say _word_.
 
