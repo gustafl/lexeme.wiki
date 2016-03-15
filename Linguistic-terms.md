@@ -18,23 +18,29 @@ This document aims to define the terms used within the project, and the reasonin
 
 ## Phonology
 
-![Alert](http://gustaf.us/images/small_icons/warning.png) **In progress.**
-
 Lexeme is mainly a tool targeted at developing reading skills, rather than listening skills. But it would be incomplete if we didn't offer a way to indicate how words are pronounced. Therefore, we have a `pronounciation` field in the database for each word, where the user may fill in an phonetic transcription. This is optional, for obvious reasons. However, if the user fills in the phonetic form, the field may be used to distinguish homographs.
 
 In the future, there may be some integration with speech synthesis, so that you can also hear the words.
 
 ## Morphology
 
-Morphology seem to be the area of study most relevant to Lexeme.
+Morphology appears to be the area of study most relevant to Lexeme.
 
 ### Word
 
-Calling words _words_ rather than _lexemes_ would appeal to a bigger audience. The price is loss of precision. And even if we use the word word, I believe it has to be used strictly in the meaning of lexeme rather than word type or some mix of both. And for the languages buffs, we still need to make clear that we actually mean lexeme when we say word. Therefore, I'm leaning towards calling words lexemes, and to educate those who need on the distinctions.
+It's tempting to use the term _word_ rather than the more precise term _lexeme_, for the basic unit of learning. But there are several problems with this. First, the loss of precision. What does it mean to say you have added a thousand words to your mental dictionary? The difference may be great in terms of lexemes, depending on the type of language you learn (in agglutinative languages, your lexeme count would be much lower than in analytic languages).
+
+One of the core ideas behind Lexeme is that the basic unit of learning is the combination of lemma + inflections, or in the case of compounds, lemma + bases. So even if we use _word_, it has to be used strictly in the meaning of lexeme. And for the languages buffs, we'd still need to make clear that we actually mean lexeme when we say _word_.
+
+Finally, we need a common term to mean "an instance of a lexeme, inflection or compound", and this seems to be a more appropriate use of the term _word_ in Lexeme. In any case, it seems unavoidable by now that Lexeme cannot be a fully intuitive experience &ndash; it will demand some linguistic knowledge. We'll have to educate those who need on how we use the terms.
 
 ### Token
 
+Word tokens are relevant only in the sense that tokens with identical spelling and pronounciation are grouped under the same lexeme (or same set of disambigious lexemes). Words are highlighted in 
+
 ### Word type
+
+
 
 ## Lexeme
 
