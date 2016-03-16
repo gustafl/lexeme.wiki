@@ -155,8 +155,7 @@ or different from the meanings of its components in isolation. The component ste
 
 Compounds are _always_ made up of exactly two lexemes. However, those lexemes may in turn be compounds. For instance, in _washing-machine mechanic_ there are three lexemes (_wash_, _machine_, and _mechanic_) and two compounds (_washing-machine_ and _washing-machine mechanic_).
 
-Combinations like 'language teacher' are not compounds. What makes it a compund is the lack of a space (or hyphen).
-
+Compounds have a head constituent. This is the lexeme in the compound hat
 It's important to note
 
 As far as I can tell, compounded lexemes seem to offer no particular challenges. In general, the impression is that Lexeme doesn't need to concern itself with morphology. It deals with the grammatical level only.
