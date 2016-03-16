@@ -1,6 +1,6 @@
 ## 2016-03-16
 
-The work on this project has turned into a study of linguistics over the past few days. First syntax, now morphology. Progress is slow on the surface, but I'm making important progress on the design. For instance, today I coined the term _unit of learning_, which is central to the whole design.
+The work on this project has turned into a study of linguistics over the past few days. First syntax, now morphology. Progress is slow on the surface, but I'm making important progress on the design. For instance, today I coined the term _unit of learning_, which will be central to the whole design.
 
 ## 2016-03-13
 
