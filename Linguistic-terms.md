@@ -16,6 +16,45 @@ The following areas of study seem most relevant to the project:
 
 This document aims to define the terms used within the project, and the reasoning behind them. I'll go through each of areas of study and decide which terms are useful and relevant to the project and which are not.
 
+## Units of learning
+
+To fully make sense of a text in a language new to you, you need more than just a dictionary. You need some grammar knowledge, to be able recognize different inflectional forms. You need to pick apart compounded words into their constituents. You need to recognize a large number of idiomatic expressions.
+
+Each of these needs correspond roughly to what I have choosen to call **units of learning**. I have tried to keep the list as short as possible, but we obviously we need more than one, or two. Currently, there are four units of learning under consideration:
+
+* lexeme
+* inflection
+* compound
+* expression
+
+Each unit of learning has a set of properties, roughly corresponding to what you see on the form. For lexemes, you see fields for spelling, pronounciation, 
+
+These units are related to each other
+
+All relations between 
+
+
+
+
+Let's start this discussion with a complete set of data types that may appear in the form:
+
+* spelling (a string of letters)
+* pronounciation (a string of IPA letters)
+* alternative spellings (zero or more alternatives to the spelling)
+* alternative pronounciations (zero or more alternatives to the pronounciation)
+* meaning/sense (a uniquely identified sense of a lexeme)
+* lexical category
+* grammatical features related to the lexeme (e.g. gender)
+* translations (zero or more translations in a set of pre-defined languages)
+* inflections (zero or more inflections described by language-specific grammatical features)
+* constituent lexemes for compounds
+* idiomatic expressions
+
+
+The **basic unit of learning** in Lexeme is the combination of lemma + inflections, or in the case of compounds, lemma + bases. It's useful to be very specific about what is included in the basic unit of learning, and what is not. Here's is a list of things that we _could_ include in the definition:
+
+
+
 ## Phonology
 
 Lexeme is mainly a tool targeted at developing reading skills, rather than listening skills. But it would be incomplete if we didn't offer a way to indicate how words are pronounced. Therefore, we have a `pronounciation` field in the database for each word, where the user may fill in an phonetic transcription. This is optional, for obvious reasons. However, if the user fills in the phonetic form, the field may be used to distinguish homographs.
@@ -28,7 +67,7 @@ Morphology appears to be the area of study most relevant to Lexeme.
 
 ### Word
 
-It's tempting to use the term _word_ rather than the more precise term _lexeme_ for the basic unit of learning. But there are several problems with this. First, the loss of precision. What does it mean to say you have added a thousand words to your mental dictionary? The difference may be great in terms of lexemes, depending on the type of language you learn (in agglutinative languages, your lexeme count would be much lower than in analytic languages).
+It's tempting to use the term _word_ rather than the more precise term _lexeme_ for the basic unit of learning. But there are several problems with the word _word_. First, the lack of precision. What does it mean to say you have added a thousand words to your mental dictionary? The difference in terms of actual lexemes may be huge, depending on the type of language you learn (in agglutinative languages, your lexeme count would be lower than in analytic languages).
 
 One of the core ideas behind Lexeme is that the basic unit of learning is the combination of lemma + inflections, or in the case of compounds, lemma + bases. So even if we use _word_, it has to be used strictly in the meaning of lexeme. And for the languages buffs, we'd still need to make clear that we actually mean lexeme when we say _word_.
 
@@ -36,15 +75,25 @@ Finally, we need a common term to mean "an instance of a lexeme, inflection or c
 
 ### Token
 
-Word tokens are relevant only in the 
+Word tokens are relevant to the word counting (statistics) part of Lexeme, when counting the total number of words in a document.
 
 ### Word type
 
-I came accross this term in (_Introducing Morphology_, 2010). The term is used in one example to group instances of words with the same spelling. Identical pronounciation and meaning is probably implied. In Lexeme, words with identical spelling and pronounciation are grouped under the same lexeme (or same set of disambigious lexemes). Word types are relevant to the word counting (statistics) and auto-highlighting parts of Lexeme.
+I came accross this term in (_Introducing Morphology_, 2010). The term is used to group instances of words with the same spelling. Identical pronounciation and meaning is probably implied. In Lexeme, words with identical spelling and pronounciation are grouped under the same lexeme (or same set of disambigious lexemes). Word types are relevant to the word counting (statistics) and auto-highlighting parts of Lexeme.
 
-## Lexeme
+### Lexeme
 
-During the early stages of design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my quasi-definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below), but this seem to be wrong too. My current understanding is that a lexeme cannot contain spaces or hyphens.
+
+
+This list assumes that there is only one unit of learning for everything, which is hardly practical. We would use the same GUI for registering simple words like "me" and registering whole expressions like "to hear something straight from the horse's mouth". This is hardly workable, due to the so called _lexical proliferation problem_ (lots of similar entries for different person, 
+
+ At least we need to keep expressions separate from other words, so we don't have to register every 
+
+Apart from this, we need to figure out how the selection algoritm is going to separate the _basic_ unit of learning from _other_ units of learning (e.g. compound lexemes or idiomatic expressions). In terms of letter-by-letter syntax, can you distinguish a single-word lexeme from a compound lexeme, or an expression? 
+
+
+
+design and development, my definition of _lexeme_ and the actual linguistic definition of the term quickly drifted apart, and my quasi-definition became increasingly confused. I wanted to leave semantics out of the lexeme concept, but still include the relationship between lexeme and inflection. To my mind, everything related to semantics would be handled by the _translation_ concept. So, my defintion was something like "a particular sequence of letters to which you can relate multiple inflections and translations". Later, I expanded my quasi-definition to include _multi-word expressions_ (see below), but this seem to be wrong too. My current understanding is that a lexeme cannot contain spaces or hyphens.
 
 As design progressed, it became clear that I needed to revert back to the actual definition of a lexeme, which is an abstract unit of meaning, coupled to a lexical category (part of speech). It's abstract in the sense that it's _not_ a particular sequence of letters, or a particular pronounciation. Lexemes contain their inflections. Eat, ate, eaten, eating all belong to the same lexeme. Drink, drank and drunk belongs to another. But the _noun_ drink is a separate lexeme from the _verb_ drink &ndash; the lexical category is part of the lexeme.
 
