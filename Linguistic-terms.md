@@ -37,7 +37,11 @@ Grammatical properties
 
 The term **grammatical property** is invented for Lexeme. It roughly corresponds to grammatical categories + noun classes. But it also allow values to be hierarcical, so that grammemes are in themselves enumerations in arbitrary levels. The linguistic terms are simply not good enough, and we needed a term to encompass all grammtical properties, whether they describe the lexeme or an inflection,
 
-All relations between 
+Units of learning should be designed to be decoupled or independent from each other, even when there are natural relations. For instance, assuming we accept compound as a unit of learning, the user must be able to register the compound _before_ registering its constituent lexemes. Likewise, the user should be able to save the compound even without the constituents. If so, the expression is simply registered as a compound with no relations to anything, as if it were a lexeme. The user may add one or both of the constituents at a later time.
+
+Both compounds and inflections have a relation to lexemes. Even in the case of lexeme/inflection, we need to make sure the user can register the inflection before the lexeme, or at least both at the same time. 
+
+It should be possible to convert between units of learning. For instance, you may have mistakenly registered something as a lexeme, before realizing it is a compound. Changing from lexeme to compound should be easy, ideally just a single click.
 
 
 
