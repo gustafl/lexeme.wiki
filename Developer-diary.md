@@ -1,3 +1,7 @@
+## 2016-03-16
+
+The work on this project has turned into a study of linguistics over the past few days. First syntax, now morphology. Progress is slow on the surface, but I'm making important progress on the design. For instance, today I coined the term _unit of learning_, which is central to the whole design.
+
 ## 2016-03-13
 
 Still no new code. I spent the day reading up on _syntax_. Will finish tomorrow. I've realized I need more linguistic grounding to cover all bases, so I've turned to an excellent linguistics textbook I bought last year (_Language Files_). I'll finish the syntax chapter tomorrow. I should probably read the morphology and semantics chapters too.
