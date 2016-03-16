@@ -20,16 +20,22 @@ This document aims to define the terms used within the project, and the reasonin
 
 To fully make sense of a text in a language new to you, you need more than just a dictionary. You need some grammar knowledge, to be able recognize different inflectional forms. You need to pick apart compounded words into their constituents. You need to recognize a large number of idiomatic expressions.
 
-Each of these needs correspond roughly to what I have choosen to call **units of learning**. I have tried to keep the list as short as possible, but we obviously we need more than one, or two. Currently, there are four units of learning under consideration:
+Each of these needs correspond roughly to what I have choosen to call **units of learning**. I have tried to keep the list as short as possible, but we obviously we need more than one. Currently, there are four units of learning under consideration, named after equivalent linguistic terms:
 
-* lexeme
-* inflection
-* compound
-* expression
+* lexeme - single words (no spaces or hyphens)
+* inflection - inflections of lexemes (no spaces or hyphens)
+* compound - compounded lexemes (may have one space space or hyphen)
+* expression (may have spaces, hyphens, apostrophes, colons and possibly other characters)
 
-Each unit of learning has a set of properties, roughly corresponding to what you see on the form. For lexemes, you see fields for spelling, pronounciation, 
+Each unit of learning has a set of properties, roughly corresponding to what you see on the form. The **unit form** (spelling + pronouncoation) is common to all four, but apart from that they all differ. For lexemes, you can select lexical category and noun classes. For inflections, can make a reference to a lexeme, and set a number of grammatical properties (which . For compounds, you see spelling pronounciaion
+
+For things to qualify on the list, there must be a reasonable expectation to be able to round-trip expressions (i.e., the expressions you register are highlighted next time you load the document). This makes shorter expressions more likely candidates than longer expressions (due to less need of co-occurence).
 
 These units are related to each other
+
+Grammatical properties
+
+The term **grammatical property** is invented for Lexeme. It roughly corresponds to grammatical categories + noun classes. But it also allow values to be hierarcical, so that grammemes are in themselves enumerations in arbitrary levels. The linguistic terms are simply not good enough, and we needed a term to encompass all grammtical properties, whether they describe the lexeme or an inflection,
 
 All relations between 
 
@@ -147,7 +153,7 @@ Through time, words with spaces often become hyphenated words, and then single w
 
 or different from the meanings of its components in isolation. The component stems of a compound may be of the same part of speech—as in the case of the English word footpath, composed of the two nouns foot and path—or they may belong to different parts of speech, as in the case of the English word blackbird, composed of the adjective black and the noun bird.
 
-
+Compounds are _always_ made up of exactly two lexemes. However, those lexemes may in turn be compounds. For instance, in _washing-machine mechanic_ there are three lexemes (_wash_, _machine_, and _mechanic_) and two compounds (_washing-machine_ and _washing-machine mechanic_).
 
 Combinations like 'language teacher' are not compounds. What makes it a compund is the lack of a space (or hyphen).
 
