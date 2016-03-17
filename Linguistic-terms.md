@@ -238,3 +238,11 @@ Translations bring no particular difficulty to the application. One idea I've ha
 ## Grammatical feature
 
 This term is used in _Language Files_ in the same sense I have used _grammatical category_. Grammatical feature is a better term I think, and it further separates the term from lexical category.
+
+### Mental lexicon
+
+The term **mental lexicon** refers to a person's total knowledge of the words of her native language. For each word, the mental lexicon may include properties such as spelling, pronounciation, meaning, lexical category, syntactic properties, inflection patterns, level of formality. But the knowledge of a word may be incomplete; you may for example know how to spell a word, but not how to pronounce it, or you may know both of those but be unable to define the word. Every person's mental lexicon is unique, and depends on things such as age, background, and profession. But within a population of native speakers, there is enough overlap to facilitate communication.
+
+Lexeme is partly built around the concept of a mental lexicon, although with Lexeme, the mental lexicon refers to a person's knowledge of words in a _foreign_ language. Lexeme even tries to mimic the incompleteness of mental lexicons by allowing the user to store only partial information on a word. One difference with Lexeme's mental lexicon is that the spelling of words is always known. The user makes a selection in the text, then decides whether the selection is a lexeme, a compound, an inflection or an expression. The kind of expression is the only thing required to save an expression.
+
+Next time the user stumbles upon the word, she may know a bit more about it, and she may add new bits of metadata to it. The _completeness factor_ of a word may even be visualized using an alternative view, where the background colors of highlighting don't refer to the lexical category, but to the completeness factor. In any case, it's important to mediate that the user isn't required (or even expected) to fill in the whole form whenever a new selection is made.
