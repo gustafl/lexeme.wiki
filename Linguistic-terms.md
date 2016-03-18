@@ -203,12 +203,16 @@ From the above, we learn the following:
 
 ## Multi-word expressions
 
+Implement expressions later, if ever. Focus on words and accept that there will be meaningful parts of the text that can't be registered. Instead, consider adding support for morphemes. Also avoid everything related to syntax.
+
 A second difficulty with natual language processing (apart from disambiguity) is so called _multi-word expressions_ (MWEs). By some estimates, more than half of all English lexemes in are MWEs, so we cannot simply ignore them. Lexeme must have some way of registering 'words with spaces' or expressions.
 
 From Lexem's point of view, MWEs and compunds are indistiguishable from each other. They are both translatable units of meaning with one or more spaces and hyphens in them.
 
 
 "idiosyncratic interpretations that cross word boundaries (or spaces)"
+
+
 
 I currently see two potential problems with handling MWEs in Lexeme. The smaller of the two is
 
