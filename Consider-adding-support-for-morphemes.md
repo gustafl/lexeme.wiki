@@ -1,1 +1,0 @@
-It could be interesting to pick apart lexemes into morphemes. There could be a "morpheme editor", where you select different parts of the lemma, and press buttons to highlight them as one of _base_, _bound base_, _prefix_, or _suffix_ (consider adding _infix_ too). Different colors would mark different kinds of morphemes.
