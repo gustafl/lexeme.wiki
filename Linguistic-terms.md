@@ -253,6 +253,8 @@ Next time the user stumbles upon the word, she may know a bit more about it, and
 
 ## Root, stem and base
 
+Quote from _English word-formation_ by Laurie Bauer (1983): 
+
 A root is a form which is not further analysable, either in terms of derivational or inflectional morphology. It is that part of word-form that remains when all inflectional and derivational affixes have been removed. A root is the basic part always present in a lexeme. In the form ‘untouchables’ the root is ‘touch’, to which first the suffix ‘-able’, then the prefix ‘un-‘ and finally the suffix ‘-s’ have been added. In a compound word like ‘wheelchair’ there are two roots, ‘wheel’ and ‘chair’.
 
 A stem is of concern only when dealing with inflectional morphology.
