@@ -250,3 +250,12 @@ The term **mental lexicon** refers to a person's total knowledge of the words of
 Lexeme is partly built around the concept of a mental lexicon, although with Lexeme, the mental lexicon refers to a person's knowledge of words in a _foreign_ language. Lexeme even tries to mimic the incompleteness of mental lexicons by allowing the user to store only partial information on a word. One difference with Lexeme's mental lexicon is that the spelling of words is always known. The user makes a selection in the text, then decides whether the selection is a lexeme, a compound, an inflection or an expression. The kind of expression is the only thing required to save an expression.
 
 Next time the user stumbles upon the word, she may know a bit more about it, and she may add new bits of metadata to it. The _completeness factor_ of a word may even be visualized using an alternative view, where the background colors of highlighting don't refer to the lexical category, but to the completeness factor. In any case, it's important to mediate that the user isn't required (or even expected) to fill in the whole form whenever a new selection is made.
+
+## Root, stem and base
+
+A root is a form which is not further analysable, either in terms of derivational or inflectional morphology. It is that part of word-form that remains when all inflectional and derivational affixes have been removed. A root is the basic part always present in a lexeme. In the form ‘untouchables’ the root is ‘touch’, to which first the suffix ‘-able’, then the prefix ‘un-‘ and finally the suffix ‘-s’ have been added. In a compound word like ‘wheelchair’ there are two roots, ‘wheel’ and ‘chair’.
+
+A stem is of concern only when dealing with inflectional morphology.
+In the form ‘untouchables’ the stem is ‘untouchable’, although in the form ‘touched’ the stem is ‘touch’; in the form ‘wheelchairs’ the stem is ‘wheelchair’, even though the stem contains two roots.
+
+A base is any form to which affixes of any kind can be added. This means that any root or any stem can be termed a base, but the set of bases is not exhausted by the union of the set of roots and the set of stems: a derivationally analysable form to which derivational affixes are added can only be referred to as a base. That is, ‘touchable’ can act as a base for prefixation to give ‘untouchable’, but in this process ‘touchable’ could not be referred to as a root because it is analysable in terms of derivational morphology, nor as a stem since it is not the adding of inflectional affixes which is in question.
