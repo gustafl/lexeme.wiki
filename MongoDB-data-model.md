@@ -27,8 +27,6 @@ Each user's lexicon is stored separately. Each word (inflection) gets its own do
 
 ## Translation
 
-It would be elegant to skip the translation type and just use lexeme or inflection documents for translations too, but it's not realistic. Dictionaries doesn't always have a set of lexemes as a translation. Some translations are more elaborate, using multiple words.
-
 ```bson
 {
     "_id": ObjectId("..."),
@@ -38,3 +36,5 @@ It would be elegant to skip the translation type and just use lexeme or inflecti
     "language": "sv"
 }
 ```
+
+It would be elegant to skip the translation type and just use lexeme documents for translations too, but this would be too restrictive. Dictionary translations don't always consist of lists of lexemes. Translations often need to be more elaborate.
