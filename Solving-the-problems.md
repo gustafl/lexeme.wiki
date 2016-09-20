@@ -34,22 +34,24 @@ I imagine Lexeme as a site where people can collaborate when learning languages.
 To proceed, I need to specify in how Lexeme can allow multiple users to gain from each other's work.
 
 
-`LoadText.html`
-`The user loads a text.`
-`The whole text is sent to the server.`
-`At the server, the text divided into words. This is done using`
-  `some form of background processing.`
-`The server makes a list of all words in the text and sorts the`
-  `list in frequency order.`
-`Then each word is compared to the user's lexicon. For each match`
-  `the word (or words, if there are multiple matches), the matching`
-  `word is sent to the client.`
-`When the client receives the word, it looks up the matching word`
-  `in the text and highlights it. If there are multiple matches,`
-  `each match will appear as a separate tab in the form.`
-`If the first tab doesn't match the actual meaning of the word,`
-  `the user can select the next tab, or the next, or the always `
-  `present new word tab.`
-`Tabs are sorted in lexical category order (nouns, verbs, adjectives,`
-  `pronouns...)`
-`When the user changes tab, the highlight of the word also changes.`
+***
+
+	LoadText.html
+	The user loads a text.
+	The whole text is sent to the server.
+	At the server, the text divided into words. This is done using
+	  some form of background processing.
+	The server makes a list of all words in the text and sorts the
+	  list in frequency order.
+	Then each word is compared to the user's lexicon. For each match
+	  the word (or words, if there are multiple matches), the matching
+	  word is sent to the client.
+	When the client receives the word, it looks up the matching word
+	  in the text and highlights it. If there are multiple matches,
+	  each match will appear as a separate tab in the form.
+	If the first tab doesn't match the actual meaning of the word,
+	  the user can select the next tab, or the next, or the always 
+	  present new word tab.
+	Tabs are sorted in lexical category order (nouns, verbs, adjectives,
+	  pronouns...)
+	When the user changes tab, the highlight of the word also changes.
