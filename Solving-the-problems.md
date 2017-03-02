@@ -34,8 +34,8 @@ Grand idea: Store everything locally. Use only batch transfers to server. We nee
 
 Basic function from scratch (virgin user + first document):
 
-    1. User highlights a word.
-    2. Local storage is queried automatically. Alternative spellings are considered different lexemes/inflections. There may be zero, one or more hits in local storage. Start with perfect hits. In the future, return near-hits too.
-    3a. If there are zero hits: Generate a new word ID. Show a pristine form and let the user register the word. All changes are saved directly to local storage (there is no save button).
-    3b. If there is one or more hits: Show a popup with one or more suggestions of previously registered words, plus one option to register a new word.
-    4a. When the user finishes editing
+1. User highlights a word.
+2. Local storage is queried automatically. Alternative spellings are considered different lexemes/inflections. There may be zero, one or more hits in local storage. Start with perfect hits. In the future, return near-hits too.
+3a. If there are zero hits: Generate a new word ID. Show a pristine form and let the user register the word. All changes are saved directly to local storage (there is no save button).
+3b. If there is one or more hits: Show a popup with one or more suggestions of previously registered words, plus one option to register a new word.
+4a. When the user finishes editing
