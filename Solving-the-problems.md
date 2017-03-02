@@ -41,3 +41,10 @@ Basic function from scratch (virgin user + first document):
 5. If the user selects an existing word from the popup, that word is displayed in the form. Each word is identified by a GUID, used as key in local storage.
 6. If the user clicks a highlighted word, that word is displayed in the form, thanks to the `data-id` attribute on the `<span>` element. Changes to the form are saved directly to local storage. This is how you update a record.
 7. The form contains a "remove this word" option too. Removing the word also removes the highlight.
+
+### The form
+
+Here follows a list of the form elements:
+
+1. Spelling: The selected word is displayed at the top of the form in a big bold font.
+2. selects whether the word is a lexeme (root) or an inflection
