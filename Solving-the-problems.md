@@ -41,6 +41,6 @@ Basic function from scratch (virgin user + first document):
 5. If the user selects an existing word from the popup, that word is displayed in the form. Each word is identified by a GUID, used as key in local storage.
 6. If the user clicks a highlighted word, that word is displayed in the form, thanks to the `data-id` in the `<span>`:
 
-    <span data-id="1234">håla</span>
-    <span data-id="2345">hålans</span>
+    &lt;span data-id="1234"&gt;håla&lt;/span&gt;
+    &lt;span data-id="2345"&gt;hålans&lt;/span&gt;
 
