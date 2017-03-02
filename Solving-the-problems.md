@@ -18,17 +18,7 @@ The user must be presented with a way to map a new or previously registered lexe
 
 One way to keep track of different homonyms would be to have one form tab for each registered lexeme matching the currently selected word, plus one tab for registering a new lexeme. Typically, the form would have one tab, but whenever two or more homonyms are registered, multiple tabs appear. Each tab is named after the lexeme and colored according to its lexical category.
 
-
-
-It would be useful to have a view that highlights homonyms to more easily spot them in the text. 
-
-always with the option of clear the automatically mapped lexeme, and register another. For convenience, there must also be a way to view all words with multiple registered meanings.
-
-2.2 The multi-user problem
-
-I imagine Lexeme as a site where people can collaborate when learning languages. At times, I have envisioned a central dictionary to which the users maps the words they find in the text. On the other hand, another central idea has been that each users has his own dictionary (the mental lexicon idea).
-
-## NEW DESIGN
+## New design
 
 Grand idea: Store everything locally. Use only batch transfers to server. We need super-fast response times when querying the lexicon, (both in the manual highlight and auto-highlight scenarios), so local storage is the way to go. The user should be able to sync local storage with server. Ideally, this should happen automatically behind the scenes at certain intervals, while network is available. This also allows us to make use of the already prepared local storage specification!
 
@@ -46,5 +36,7 @@ Basic function from scratch (virgin user + first document):
 
 Here follows a list of the form elements:
 
-1. Spelling: The selected word is displayed at the top of the form in a big bold font.
-2. selects whether the word is a lexeme (root) or an inflection
+1. Spelling - The selected word is displayed at the top of the form in a big bold font.
+2. Root or inflection
+3. If Root
+    1. Hello
