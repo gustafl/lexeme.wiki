@@ -39,4 +39,16 @@ Here follows a list of the form elements:
 1. Spelling - The selected word is displayed at the top of the form in a big bold font.
 2. Root or inflection
 3. If Root
-    1. Hello
+    1. Translation section appears
+    2. IPA section appears
+    3. Lexical categories appear
+    4. Root-based grammatical categories appear
+4. If inflection
+    1. IPA section appears
+    2. Inflection-based grammatical categories appear
+
+Optional additions to the Root form (to be considered in the future):
+
+1. Murray's classification of words appear (optionally)
+2. Related words (derivations)
+3. Related compounds
