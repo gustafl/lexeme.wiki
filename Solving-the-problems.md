@@ -28,30 +28,14 @@ always with the option of clear the automatically mapped lexeme, and register an
 
 I imagine Lexeme as a site where people can collaborate when learning languages. At times, I have envisioned a central dictionary to which the users maps the words they find in the text. On the other hand, another central idea has been that each users has his own dictionary (the mental lexicon idea).
 
+## NEW DESIGN
 
+Grand idea: Store everything locally. Use only batch transfers to server. We need super-fast response times when querying the lexicon, (both in the manual highlight and auto-highlight scenarios), so local storage is the way to go. The user should be able to sync local storage with server. Ideally, this should happen automatically behind the scenes at certain intervals, while network is available. This also allows us to make use of the already prepared local storage specification!
 
+Basic function from scratch (virgin user + first document):
 
-To proceed, I need to specify in how Lexeme can allow multiple users to gain from each other's work.
-
-
-***
-
-	LoadText.html
-	The user loads a text.
-	The whole text is sent to the server.
-	At the server, the text divided into words. This is done using
-	  some form of background processing.
-	The server makes a list of all words in the text and sorts the
-	  list in frequency order.
-	Then each word is compared to the user's lexicon. For each match
-	  the word (or words, if there are multiple matches), the matching
-	  word is sent to the client.
-	When the client receives the word, it looks up the matching word
-	  in the text and highlights it. If there are multiple matches,
-	  each match will appear as a separate tab in the form.
-	If the first tab doesn't match the actual meaning of the word,
-	  the user can select the next tab, or the next, or the always 
-	  present new word tab.
-	Tabs are sorted in lexical category order (nouns, verbs, adjectives,
-	  pronouns...)
-	When the user changes tab, the highlight of the word also changes.
+    1. User highlights a word.
+    2. Local storage is queried automatically. Alternative spellings are considered different lexemes/inflections. There may be zero, one or more hits in local storage. Start with perfect hits. In the future, return near-hits too.
+    3a. If there are zero hits: Generate a new word ID. Show a pristine form and let the user register the word. All changes are saved directly to local storage (there is no save button).
+    3b. If there is one or more hits: Show a popup with one or more suggestions of previously registered words, plus one option to register a new word.
+    4a. When the user finishes editing
