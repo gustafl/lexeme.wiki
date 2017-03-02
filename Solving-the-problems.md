@@ -36,11 +36,11 @@ Basic function from scratch (virgin user + first document):
 
 1. User highlights a word.
 2. Local storage is queried automatically. Alternative spellings are considered different lexemes/inflections. There may be zero, one or more hits in local storage. Start with perfect hits. In the future, return near-hits too.
-3. If there are zero hits: Generate a new GUID and create a new local storage record. Show a pristine form and let the user register the word. All changes are saved directly to local storage (there is no save button). The record for the current word is updated repepatedly with each form change.
+3. If there are zero hits: Generate a new GUID and create a new local storage record. This is when the word gets its identity. Show a pristine form and let the user register the word. All changes are saved directly to local storage (there is no save button). The record for the current word is updated repepatedly with each form change.
 4. If there is one or more hits: Show a popup with one or more suggestions of previously registered words, plus one option to register a new word.
 5. If the user selects an existing word from the popup, that word is displayed in the form. Each word is identified by a GUID, used as key in local storage.
 6. If the user clicks a highlighted word, that word is displayed in the form, thanks to the `data-id` in the `<span>`:
 
-    &lt;span data-id="1234"&gt;håla&lt;/span&gt;
-    &lt;span data-id="2345"&gt;hålans&lt;/span&gt;
+    `&lt;span data-id="1234"&gt;håla&lt;/span&gt;
+    &lt;span data-id="2345"&gt;hålans&lt;/span&gt;`
 
