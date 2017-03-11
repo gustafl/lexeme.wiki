@@ -1,3 +1,9 @@
+## 2017-03-11
+
+I've started looking at this project again after a hiatus of almost a year. I have a full-time job and not much time or energy for hobby projects, so progress will be slow. But hopefully I can overcome some of the hurdles I found last time. Most of the hurdles where due to poor specification, which in turn was due to the complexity of the domain. I'm breaking new ground with this project, so there's nothing to copy from.
+
+In the last few days, I have considered context menus as a way of dealing with the homonym problem. I've learned that it's possible to make a dynamic and elegant context menu and to have it work flawlessly in modern web browsers. This is very promising.
+
 ## 2016-03-16
 
 The work on this project has turned into a study of linguistics over the past few days. First syntax, now morphology. Progress is slow on the surface, but I'm making important progress on the design. For instance, today I coined the term _unit of learning_, which will be central to the whole design.
