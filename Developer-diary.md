@@ -1,6 +1,6 @@
 ## 2017-03-11
 
-I've started looking at this project again after a hiatus of almost a year. I have a full-time job and not much time or energy for hobby projects, so progress will be slow. But hopefully I can overcome some of the hurdles I found last time. Most of the hurdles where due to poor specification, which in turn was due to the complexity of the domain. I'm breaking new ground with this project, so there's nothing to copy from.
+I've started looking at this project again after a hiatus of almost a year. I don't have much time or energy for hobby projects these days, so progress will be slow, but hopefully I can overcome some of the hurdles I found last time. Most of the hurdles where due to poor specification (which in turn was due to the complexity of the domain). I'm breaking new ground with this project, so there's nothing to copy from.
 
 In the last few days, I have considered context menus as a way of dealing with the homonym problem. I've learned that it's possible to make a dynamic and elegant context menu and to have it work flawlessly in modern web browsers. This is very promising.
 
