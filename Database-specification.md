@@ -2,7 +2,7 @@
 
 # 1\. Database
 
-The database store each user's lexemes, inflections and translations. Each lexeme or inflection relates to a number of grammatical properties. Apart from storing words and their grammatical properties, the database also keeps track of which properties are relevant for each language.
+The database stores each user's lexemes, inflections and translations. Each lexeme or inflection relates to a number of grammatical properties. Apart from storing words and their grammatical properties, the database also keeps track of which properties are relevant for each language.
 
 ![Lexeme database](http://gustaf.us/dev/lexeme/lexeme_db.png)
 
