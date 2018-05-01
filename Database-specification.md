@@ -102,3 +102,11 @@ Lexical categories (also known as _parts of speech_) is the basic classification
 ## 2.11\. translation
 
 Each lexeme may have multiple translations in one or more languages. Synonym translations in one language are stored in separate records.
+
+## 2.12\. user
+
+Stores user data and credentials for each user.
+
+## 2.13\. user_log
+
+Stores changes to users.
