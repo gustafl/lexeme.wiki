@@ -4,9 +4,9 @@
 
 The purpose of this database is to store lexemes and their inflections and translations in multiple languages. Each lexeme or inflection relates to a number of grammatical properties. Apart from storing words and their grammatical properties, the database also keeps track of which properties are relevant for each language.
 
-![Lexeme database](http://gustaf.us/dev/lexeme/lexeme_data_model.png)
+![Lexeme database](http://gustaf.us/dev/lexeme/lexeme_db.png)
 
-Data is organized in 11 tables.
+Data is organized in 13 tables.
 
 * `grammatical_category`
 * `grammeme`
@@ -19,6 +19,8 @@ Data is organized in 11 tables.
 * `lexeme_grammatical_category`
 * `lexical_category`
 * `translation`
+* `user`
+* `user_log`
 
 These tables may be grouped into three categories:
 
