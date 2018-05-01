@@ -25,22 +25,22 @@ Data is organized in 13 tables.
 These tables may be grouped into four categories:
 
 * Core tables
-    * lexeme
-    * inflection
-    * translation
+    * `lexeme`
+    * `inflection`
+    * `translation`
 * Metadata tables
-    * language
-    * lexical_category
-    * grammatical_category
-    * grammeme
+    * `language`
+    * `lexical_category`
+    * `grammatical_category`
+    * `grammeme`
 * Mapping tables
-    * lexeme_grammatical_category
-    * inflection_grammatical_category
-    * language_grammatical_category
-    * language_grammeme
+    * `lexeme_grammatical_category`
+    * `inflection_grammatical_category`
+    * `language_grammatical_category`
+    * `language_grammeme`
 * User tables
-    * user
-    * user_log
+    * `user`
+    * `user_log`
 
 ## 1.1\. Software
 
