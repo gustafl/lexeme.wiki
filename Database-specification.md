@@ -6,7 +6,7 @@ The database stores each user's lexemes, inflections and translations. Each lexe
 
 ![Lexeme database](http://gustaf.us/dev/lexeme/lexeme_db.png)
 
-Data is organized in 13 tables, which may be grouped into four categories:
+Data is organized in 13 tables, which may be grouped into 4 categories:
 
 * Core tables
     * `lexeme`
